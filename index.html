@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>BambuCasa — Calculadora de Tinta, Tijolos por Metro Quadrado, Concreto, Piso e Consumo de Energia Grátis</title>
+<meta name="description" content="Calculadora de tinta grátis: quantos litros e latas para pintar parede ou ambiente. Quantos tijolos por metro quadrado, calculadora de concreto (cimento, areia e brita por traço), piso e caixas, reboco e contrapiso, telhas por área e inclinação, consumo de energia em kWh e custo por mês, e lista de mudança completa. Sem login, direto no navegador.">
+<meta name="keywords" content="calculadora de tinta, quantos litros de tinta por metro quadrado, quantas latas de tinta, quantos tijolos por metro quadrado, calculadora de tijolos, calculadora de concreto, traço de concreto, quantos sacos de cimento por metro cúbico, calculadora de piso, quantas caixas de piso, argamassa por metro quadrado, rejunte por metro quadrado, calculadora de reboco, contrapiso, quantas telhas por metro quadrado, consumo de energia kwh, calculadora de consumo de energia, quanto gasta um chuveiro por mês, lista de mudança, checklist de mudança, calculadora de obra, material de construção">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mariobignami.github.io/bambu-casa/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BambuCasa">
+<meta property="og:title" content="BambuCasa — Calculadora de Tinta, Tijolos, Concreto, Piso e Energia Grátis">
+<meta property="og:description" content="Quantos litros de tinta, tijolos por metro quadrado, concreto por traço, caixas de piso, telhas, consumo de energia em kWh e lista de mudança. Grátis, sem login, no navegador.">
+<meta property="og:url" content="https://mariobignami.github.io/bambu-casa/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BambuCasa — Calculadoras de Obra e Casa Grátis">
+<meta name="twitter:description" content="Calculadora de tinta, tijolos por metro quadrado, concreto, piso, telhas, consumo de energia em kWh e lista de mudança. Sem login.">
+<meta name="google-adsense-account" content="ca-pub-5726177251340565">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='1.5' y='1.5' width='45' height='45' rx='12' fill='%237a2d12'/%3E%3Crect x='6' y='7' width='6' height='34' rx='3' fill='%238fe3ae'/%3E%3Crect x='6' y='17.5' width='6' height='2.4' fill='%237a2d12'/%3E%3Crect x='6' y='28.5' width='6' height='2.4' fill='%237a2d12'/%3E%3Cpath d='M31 15 L43 26 H39.5 V39 H22.5 V26 H19 Z' fill='%23f2a65a'/%3E%3Crect x='28.2' y='30' width='5.6' height='9' rx='1' fill='%237a2d12'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3XKNFJ2JWL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3XKNFJ2JWL');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5726177251340565" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"BambuCasa","url":"https://mariobignami.github.io/bambu-casa/","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":["pt-BR","en","es"],"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"description":"Calculadoras de obra e casa grátis: tinta por parede e ambiente com litros e latas, piso e revestimento com caixas, argamassa e rejunte, concreto com cimento, areia, brita e água por traço, tijolos e blocos por metro quadrado, consumo de energia em kWh com custo mensal, lista de mudança, reboco e contrapiso, e telhas por área e inclinação.","featureList":["Calculadora de tinta","Calculadora de piso e revestimento","Calculadora de concreto por traço","Tijolos e blocos por metro quadrado","Consumo de energia em kWh e custo por mês","Lista de mudança (checklist)","Areia e cimento para reboco e contrapiso","Telhas por área e inclinação"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quantos litros de tinta por metro quadrado?","acceptedAnswer":{"@type":"Answer","text":"Uma tinta acrílica comum rende cerca de 10 m² por litro por demão em parede lisa e já selada. Para 40 m² de parede com 2 demãos, são 80 m² de pintura, ou seja, cerca de 8 litros, mais uma margem de perda de 10%. O rendimento exato vem no rótulo da lata e cai em parede porosa, com massa nova ou cor muito diferente da atual."}},
+{"@type":"Question","name":"Quantos tijolos por metro quadrado?","acceptedAnswer":{"@type":"Answer","text":"Depende do tamanho do tijolo ou bloco e da junta de argamassa. Um bloco cerâmico de 9×19×19 cm assentado deitado, com junta de 1 cm, rende cerca de 25 peças por m². Um bloco de concreto de 14×19×39 cm rende cerca de 12,5 peças por m². A calculadora considera as medidas da peça, a junta e uma margem de quebra."}},
+{"@type":"Question","name":"Quantos sacos de cimento por metro cúbico de concreto?","acceptedAnswer":{"@type":"Answer","text":"No traço 1:2:3 (cimento:areia:brita, em volume), 1 m³ de concreto consome aproximadamente 7,4 sacos de cimento de 50 kg (compre 8), 0,5 m³ de areia e 0,75 m³ de brita. Traços mais fortes, como 1:1,5:3, passam de 8 sacos por m³; traços fracos, como 1:3:4, ficam perto de 5 sacos."}},
+{"@type":"Question","name":"Como calcular o consumo de energia de um aparelho em kWh?","acceptedAnswer":{"@type":"Answer","text":"Multiplique a potência em watts pelas horas de uso por dia e pelos dias no mês, e divida por 1.000. Um chuveiro de 5.500 W usado 30 minutos por dia consome 5.500 × 0,5 × 30 ÷ 1.000 = 82,5 kWh por mês. Para o custo, multiplique os kWh pela tarifa da sua conta de luz, em R$ por kWh."}},
+{"@type":"Question","name":"Quantas telhas por metro quadrado de telhado?","acceptedAnswer":{"@type":"Answer","text":"Telha portuguesa rende cerca de 17 peças por m², a romana cerca de 16 e a francesa cerca de 16. Lembre que a área do telhado é maior que a área da planta da casa por causa da inclinação: com 30% de inclinação, a área real é cerca de 4,4% maior. Some uma margem de quebra de 5% a 10%."}},
+{"@type":"Question","name":"As calculadoras do BambuCasa substituem um profissional de obra?","acceptedAnswer":{"@type":"Answer","text":"Não. Os resultados são estimativas para compra de material, com fórmulas e consumos médios citados em cada ferramenta. Estrutura, fundação e instalações devem ser dimensionadas e acompanhadas por engenheiro, arquiteto ou pedreiro experiente, e os consumos reais variam com o material e a execução."}}
+]}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#f7efe8;--surface:#fff;--surface2:#f3e2d3;--ink:#2b1a10;--muted:#7a5c48;--line:#e8d3c0;--accent:#c1502e;--accent-ink:#fff;--accent-soft:#fbe3d3;--roof:#e07b39;--warn:#b7791f;--err:#c0392b;--shadow:0 1px 2px rgba(70,32,10,.06),0 8px 24px rgba(70,32,10,.07);--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#17100c;--surface:#241812;--surface2:#2f2016;--ink:#f5e6d8;--muted:#c09a7d;--line:#3d2a1c;--accent:#f08a4b;--accent-ink:#2b1404;--accent-soft:#3a2413;--roof:#f2a65a;--warn:#e0aa4e;--err:#f1948a;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;background:none;border:0;padding:4px 0;color:var(--ink);min-height:40px}
+.brand .hl{color:var(--accent)}
+.family-badge{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:600;color:var(--muted);text-decoration:none;min-height:36px}
+.family-badge:hover{color:var(--accent);border-color:var(--accent)}
+.header-spacer{flex:1}
+.lang-switch{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang-switch button{border:0;background:none;padding:7px 12px;min-height:36px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.lang-switch button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px;width:100%}
+.hero{padding:40px 0 6px;text-align:center}
+.hero h1{font-size:clamp(1.65rem,4.5vw,2.5rem);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+.hero h1 .hl{color:var(--accent)}
+.hero p{margin:0 auto;max-width:640px;color:var(--muted)}
+.search-row{max-width:560px;margin:24px auto 0}
+.search-row input{width:100%;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:1rem;box-shadow:var(--shadow);outline:none;min-height:48px}
+.search-row input:focus{border-color:var(--accent)}
+.disclaimer{max-width:640px;margin:16px auto 0;color:var(--muted);font-size:.86rem;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 14px;text-align:left}
+.disclaimer b{color:var(--accent)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0 18px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;min-height:38px;font-weight:600;font-size:.9rem;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:14px;padding-bottom:20px}
+.card{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%}
+.card:hover{border-color:var(--accent)}
+.card .tile{width:44px;height:44px;border-radius:11px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.card .tile svg{width:24px;height:24px}
+.card h3{margin:0;font-size:1.02rem}.card p{margin:0;color:var(--muted);font-size:.9rem}
+.seo-text{max-width:760px;margin:10px auto 0;padding-bottom:8px}
+.seo-text h2{font-size:1.25rem;margin:26px 0 8px}
+.seo-text p{color:var(--muted);margin:0 0 10px}
+.seo-text details{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:4px 16px;margin-bottom:10px}
+.seo-text summary{font-weight:600;padding:10px 0;cursor:pointer;min-height:40px}
+.seo-text details p{padding-bottom:8px}
+.tool-view{padding:22px 0 48px}
+.back-btn{background:none;border:0;color:var(--accent);font-weight:600;padding:8px 4px;min-height:40px;font-size:.95rem}
+.tool-view h2{margin:2px 0 4px;font-size:1.5rem}
+.tool-view .sub{color:var(--muted);margin:0 0 18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
+.panel h3{margin:0 0 12px;font-size:1rem}
+.opts{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.opts .field{display:flex;flex-direction:column;gap:5px;flex:1 1 130px;min-width:0}
+.opts label{font-size:.85rem;font-weight:600;color:var(--muted)}
+input[type=text],input[type=number],select{border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:9px 12px;min-height:44px;outline:none;width:100%;max-width:100%}
+input:focus,select:focus{border-color:var(--accent)}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--bg)}
+.seg button{flex:1;border:0;background:none;padding:9px 10px;min-height:44px;font-weight:600;font-size:.9rem;color:var(--muted);white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px;min-height:40px;font-weight:600;font-size:.9rem}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{color:var(--accent-ink);opacity:.92}
+.btn:disabled{opacity:.45;cursor:default}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:10px}
+.stat{background:var(--surface2);border-radius:11px;padding:12px;text-align:center;min-width:0}
+.stat b{display:block;font-size:1.4rem;line-height:1.2;color:var(--accent);overflow-wrap:anywhere}
+.stat span{font-size:.8rem;color:var(--muted);font-weight:600}
+.result-note{margin:12px 0 0;color:var(--muted);font-size:.92rem}
+.result-note b{color:var(--ink)}
+.source-note{margin:12px 0 0;color:var(--muted);font-size:.82rem;border-top:1px dashed var(--line);padding-top:10px}
+.empty-note{color:var(--muted);margin:0}
+table.rows{width:100%;border-collapse:collapse;font-size:.92rem}
+table.rows th,table.rows td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+table.rows th{color:var(--muted);font-size:.8rem}
+table.rows tr:last-child td{border-bottom:0}
+table.rows td.num,table.rows th.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.appliance{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px;background:var(--bg)}
+.appliance .opts .field{flex:1 1 110px}
+.remove-btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;min-height:40px;min-width:40px;padding:6px 14px;font-weight:600;font-size:.85rem;color:var(--muted)}
+.remove-btn:hover{color:var(--err);border-color:var(--err)}
+.check-group{margin-bottom:6px}
+.check-group h3{margin:14px 0 6px;font-size:.98rem}
+.check-item{display:flex;align-items:center;gap:10px;padding:7px 4px;border-bottom:1px solid var(--line);cursor:pointer;min-height:42px}
+.check-item:last-child{border-bottom:0}
+.check-item input{width:20px;height:20px;flex:0 0 auto;accent-color:var(--accent)}
+.check-item.done span{color:var(--muted);text-decoration:line-through}
+.progress{height:12px;border-radius:999px;background:var(--surface2);overflow:hidden;margin-top:10px}
+.progress>div{height:100%;background:var(--accent);border-radius:999px;transition:width .25s ease;max-width:100%}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:999px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:50;max-width:92vw;text-align:center}
+.toast.show{opacity:1}
+.ad-slot{max-width:1080px;margin:0 auto;padding:0 16px}
+.ad-slot ins{display:block}
+footer{border-top:1px solid var(--line);padding:28px 16px 44px;text-align:center;color:var(--muted);font-size:.9rem;margin-top:10px}
+footer .fam-title{font-weight:700;color:var(--ink);margin-bottom:12px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;max-width:900px;margin:0 auto 16px}
+footer nav a{color:var(--muted);text-decoration:none;padding:6px 2px;min-height:36px;display:inline-flex;align-items:center}
+footer nav a:hover{color:var(--accent)}
+footer nav a.current{color:var(--accent);font-weight:700}
+footer .foot-disc{max-width:640px;margin:0 auto 10px;font-size:.84rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{header,.chips,.search-row,.ad-slot,footer,.back-btn,.btn-row{display:none!important}}
+</style>
+</head>
+<body>
+<header><div class="header-in">
+<button class="brand" id="brandBtn" aria-label="BambuCasa">
+<svg width="34" height="34" viewBox="0 0 48 48" role="img" aria-label="Logotipo do BambuCasa: talo de bambu ao lado de uma casa"><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#7a2d12"/><rect x="6" y="7" width="6" height="34" rx="3" fill="#8fe3ae"/><rect x="6" y="17.5" width="6" height="2.4" fill="#7a2d12"/><rect x="6" y="28.5" width="6" height="2.4" fill="#7a2d12"/><path d="M31 15 L43 26 H39.5 V39 H22.5 V26 H19 Z" fill="#f2a65a"/><rect x="28.2" y="30" width="5.6" height="9" rx="1" fill="#7a2d12"/></svg>
+<span>Bambu<span class="hl">Casa</span></span></button>
+<a class="family-badge" href="https://mariobignami.github.io/">🎋 <span id="badgeText">Família Bambu</span></a>
+<div class="header-spacer"></div>
+<div class="lang-switch" role="group" aria-label="Language">
+<button data-lang="pt" aria-pressed="true">PT</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="es" aria-pressed="false">ES</button>
+</div>
+</div></header>
+
+<main class="wrap">
+<section id="homeView">
+<div class="hero">
+<h1 id="heroTitle">Calculadoras de <span class="hl">obra e casa</span>, grátis e sem login</h1>
+<p id="heroSub">Tinta, piso, concreto, tijolos, telhas, energia e mudança, com margem de perda e fórmulas citadas. Os cálculos rodam no seu navegador: as medidas digitadas não são enviadas para cálculo.</p>
+<div class="search-row"><input type="search" id="searchInput" autocomplete="off" placeholder="Buscar ferramenta…" aria-label="Buscar ferramenta"></div>
+<div class="disclaimer" id="disclaimerBox"><b>Aviso de obra:</b> os resultados são estimativas para compra de material. Confira medidas e consumos reais antes de comprar, e não dispense um profissional em estrutura e instalações.</div>
+</div>
+<div class="chips" id="chips"></div>
+<div class="grid" id="toolGrid"></div>
+
+<article class="seo-text" id="seoText">
+<h2 id="seoH2a">Calculadoras de obra e casa grátis, com margem de perda</h2>
+<p id="seoPa">O BambuCasa reúne as calculadoras de obra e casa mais procuradas em um só lugar, sem cadastro e sem custo: calculadora de tinta que mostra quantos litros de tinta por metro quadrado e quantas latas comprar para uma parede ou um ambiente inteiro, já descontando portas e janelas e contando as demãos; calculadora de piso e revestimento com metros quadrados, caixas, argamassa e rejunte; calculadora de concreto com cimento, areia, brita e água por traço, para laje, piso, viga ou fundação; calculadora de quantos tijolos por metro quadrado para bloco cerâmico, bloco de concreto e tijolo maciço; consumo de energia em kWh de cada aparelho da casa, com o custo por mês na sua tarifa; lista de mudança completa em checklist; areia e cimento para reboco e contrapiso por espessura e traço; e quantas telhas por metro quadrado conforme o tipo de telha e a inclinação do telhado.</p>
+<p id="seoPb">Cada ferramenta mostra a fórmula e o consumo médio que usa, e quase todas têm campo de margem de perda ou quebra, porque em obra sempre sobra corte, respingo e peça trincada. Os cálculos acontecem no seu navegador e as medidas que você digita não são enviadas para nenhum servidor de cálculo; o site usa Google Analytics e anúncios do AdSense. Os resultados são estimativas para compra de material: confira o rendimento no rótulo do produto e, em estrutura, fundação e instalações, conte com um engenheiro, arquiteto ou pedreiro experiente.</p>
+<h2 id="seoH2b">Perguntas frequentes</h2>
+<div id="faqList">
+<details><summary>Quantos litros de tinta por metro quadrado?</summary><p>Uma tinta acrílica comum rende cerca de 10 m² por litro por demão em parede lisa e já selada. Para 40 m² de parede com 2 demãos, são 80 m² de pintura, ou seja, cerca de 8 litros, mais uma margem de perda de 10%. O rendimento exato vem no rótulo da lata e cai em parede porosa, com massa nova ou cor muito diferente da atual.</p></details>
+<details><summary>Quantos tijolos por metro quadrado?</summary><p>Depende do tamanho do tijolo ou bloco e da junta de argamassa. Um bloco cerâmico de 9×19×19 cm assentado deitado, com junta de 1 cm, rende cerca de 25 peças por m². Um bloco de concreto de 14×19×39 cm rende cerca de 12,5 peças por m². A calculadora considera as medidas da peça, a junta e uma margem de quebra.</p></details>
+<details><summary>Quantos sacos de cimento por metro cúbico de concreto?</summary><p>No traço 1:2:3 (cimento:areia:brita, em volume), 1 m³ de concreto consome aproximadamente 7,4 sacos de cimento de 50 kg (compre 8), 0,5 m³ de areia e 0,75 m³ de brita. Traços mais fortes, como 1:1,5:3, passam de 8 sacos por m³; traços fracos, como 1:3:4, ficam perto de 5 sacos.</p></details>
+<details><summary>Como calcular o consumo de energia de um aparelho em kWh?</summary><p>Multiplique a potência em watts pelas horas de uso por dia e pelos dias no mês, e divida por 1.000. Um chuveiro de 5.500 W usado 30 minutos por dia consome 5.500 × 0,5 × 30 ÷ 1.000 = 82,5 kWh por mês. Para o custo, multiplique os kWh pela tarifa da sua conta de luz, em R$ por kWh.</p></details>
+<details><summary>Quantas telhas por metro quadrado de telhado?</summary><p>Telha portuguesa rende cerca de 17 peças por m², a romana cerca de 16 e a francesa cerca de 16. Lembre que a área do telhado é maior que a área da planta da casa por causa da inclinação: com 30% de inclinação, a área real é cerca de 4,4% maior. Some uma margem de quebra de 5% a 10%.</p></details>
+<details><summary>As calculadoras do BambuCasa substituem um profissional de obra?</summary><p>Não. Os resultados são estimativas para compra de material, com fórmulas e consumos médios citados em cada ferramenta. Estrutura, fundação e instalações devem ser dimensionadas e acompanhadas por engenheiro, arquiteto ou pedreiro experiente, e os consumos reais variam com o material e a execução.</p></details>
+</div>
+</article>
+</section>
+
+<section id="toolView" class="tool-view" hidden>
+<button class="back-btn" id="backBtn">← Todas as ferramentas</button>
+<h2 id="toolTitle"></h2>
+<p class="sub" id="toolSub"></p>
+<div id="toolBody"></div>
+</section>
+</main>
+
+<div class="ad-slot" id="adSlot"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5726177251340565" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+
+<footer>
+<div class="fam-title">🎋 <span id="footerFam">Família Bambu</span></div>
+<nav id="familyNav" aria-label="Família Bambu"></nav>
+<div class="foot-disc" id="footerDisc">Estimativas para compra de material, com fórmulas e consumos médios citados em cada ferramenta. Confira medidas e rendimento do produto antes de comprar; estrutura e instalações pedem um profissional.</div>
+<div id="footerText">BambuCasa · calculadoras de obra e casa grátis, direto no navegador.</div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+function L(pt,en,es){return {pt:pt,en:en,es:es};}
+var LANG="pt";
+try{var q=new URLSearchParams(location.search).get("lang");var savedLang=localStorage.getItem("bambucasa-lang");
+if(q&&["pt","en","es"].indexOf(q)>=0)LANG=q;
+else if(savedLang&&["pt","en","es"].indexOf(savedLang)>=0)LANG=savedLang;
+else{var nl=(navigator.language||"en").toLowerCase();LANG=nl.indexOf("pt")===0?"pt":(nl.indexOf("es")===0?"es":"en");}}catch(e){}
+function t(o){return o[LANG]||o.en;}
+function locale(){return LANG==="pt"?"pt-BR":(LANG==="es"?"es-ES":"en-US");}
+function fmt(n,dec){if(n==null||!isFinite(n))return "—";return n.toLocaleString(locale(),{minimumFractionDigits:dec||0,maximumFractionDigits:dec||0});}
+function parseNum(v){if(v==null)return NaN;var s=String(v).trim().replace(/\s/g,"");if(s.indexOf(",")>=0&&s.indexOf(".")>=0)s=s.replace(/\./g,"").replace(",",".");else s=s.replace(",",".");var n=parseFloat(s);return isFinite(n)?n:NaN;}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+var toastTimer=null;
+function toast(msg){var el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.classList.remove("show");},2200);}
+
+/*PURE*/
+function withWaste(value,wastePct){return value*(1+(wastePct||0)/100);}
+function paintCalc(areaM2,coats,coverageM2PerL,wastePct){
+var liters=withWaste(areaM2*coats/coverageM2PerL,wastePct);
+return {area:areaM2,paintedArea:areaM2*coats,liters:liters,
+cans18:Math.ceil(liters/18),gallons36:Math.ceil(liters/3.6),quarts09:Math.ceil(liters/0.9)};}
+function paintCombo(liters){
+var cans=Math.floor(liters/18);var rest=liters-cans*18;
+var gallons=Math.floor(rest/3.6);rest-=gallons*3.6;
+var quarts=Math.ceil(rest/0.9-1e-9);
+if(quarts===4){gallons+=1;quarts=0;}
+if(gallons===5){cans+=1;gallons=0;}
+return {cans18:cans,gallons36:gallons,quarts09:quarts,total:cans*18+gallons*3.6+quarts*0.9};}
+function floorCalc(areaM2,boxM2,wastePct,mortarKgM2,groutKgM2){
+var buyArea=withWaste(areaM2,wastePct);
+var mortarKg=withWaste(areaM2*mortarKgM2,wastePct);
+var groutKg=withWaste(areaM2*groutKgM2,wastePct);
+return {area:areaM2,buyArea:buyArea,boxes:Math.ceil(buyArea/boxM2),
+mortarKg:mortarKg,mortarBags20:Math.ceil(mortarKg/20),
+groutKg:groutKg,groutBags5:Math.ceil(groutKg/5)};}
+function concreteCalc(volumeM3,ratio,wastePct){
+var dry=volumeM3*1.54;var sum=ratio[0]+ratio[1]+ratio[2];
+var cementVol=dry*ratio[0]/sum,sandVol=dry*ratio[1]/sum,gravelVol=dry*ratio[2]/sum;
+var cementKg=withWaste(cementVol*1440,wastePct);
+return {volume:volumeM3,cementKg:cementKg,cementBags50:Math.ceil(cementKg/50),
+sandM3:withWaste(sandVol,wastePct),gravelM3:withWaste(gravelVol,wastePct),
+waterL:withWaste(cementVol*1440*0.5,wastePct)};}
+function bricksCalc(areaM2,pieceLenCm,pieceHeightCm,jointCm,wastePct,thicknessCm){
+var perM2=1/(((pieceLenCm+jointCm)/100)*((pieceHeightCm+jointCm)/100));
+var pieces=Math.ceil(withWaste(areaM2*perM2,wastePct));
+var wallVol=areaM2*(thicknessCm/100);
+var piecesVol=areaM2*perM2*(pieceLenCm/100)*(pieceHeightCm/100)*(thicknessCm/100);
+var mortarM3=Math.max(0,wallVol-piecesVol)*1.15;
+return {area:areaM2,perM2:perM2,pieces:pieces,mortarM3:mortarM3};}
+function energyKwh(watts,hoursPerDay,daysPerMonth,qty){
+return watts*hoursPerDay*daysPerMonth*(qty||1)/1000;}
+function plasterCalc(areaM2,thicknessCm,ratio,wastePct){
+var volume=areaM2*(thicknessCm/100)*1.30;
+var sum=ratio.reduce(function(a,b){return a+b;},0);
+var cementVol=volume*ratio[0]/sum;
+var cementKg=withWaste(cementVol*1440,wastePct);
+var out={volume:areaM2*(thicknessCm/100),cementKg:cementKg,cementBags50:Math.ceil(cementKg/50),
+sandM3:withWaste(volume*ratio[ratio.length-1]/sum,wastePct),limeBags20:0};
+if(ratio.length===3)out.limeBags20=Math.ceil(withWaste(volume*ratio[1]/sum*600,wastePct)/20);
+return out;}
+function roofCalc(planAreaM2,slopePct,tilesPerM2,wastePct,ridgeLengthM,ridgePerM){
+var slopeFactor=Math.sqrt(1+Math.pow(slopePct/100,2));
+var roofArea=planAreaM2*slopeFactor;
+return {planArea:planAreaM2,slopeFactor:slopeFactor,roofArea:roofArea,
+tiles:Math.ceil(withWaste(roofArea*tilesPerM2,wastePct)),
+ridgePieces:ridgeLengthM>0?Math.ceil(withWaste(ridgeLengthM*(ridgePerM||3),wastePct)):0};}
+/*ENDPURE*/
+
+var UI={
+family:L("Família Bambu","Bambu Family","Familia Bambu"),
+heroTitle:L('Calculadoras de <span class="hl">obra e casa</span>, grátis e sem login','<span class="hl">Home & construction</span> calculators, free and no sign-up','Calculadoras de <span class="hl">obra y casa</span>, gratis y sin registro'),
+heroSub:L("Tinta, piso, concreto, tijolos, telhas, energia e mudança, com margem de perda e fórmulas citadas. Os cálculos rodam no seu navegador: as medidas digitadas não são enviadas para cálculo.",
+"Paint, flooring, concrete, bricks, roof tiles, energy and moving, with waste margins and cited formulas. Calculations run in your browser: the measurements you type are not sent anywhere for calculation.",
+"Pintura, piso, hormigón, ladrillos, tejas, energía y mudanza, con margen de pérdida y fórmulas citadas. Los cálculos corren en tu navegador: las medidas que escribes no se envían a ningún servidor para calcular."),
+search:L("Buscar ferramenta…","Search tools…","Buscar herramienta…"),
+disclaimer:L("<b>Aviso de obra:</b> os resultados são estimativas para compra de material. Confira medidas e consumos reais antes de comprar, e não dispense um profissional em estrutura e instalações.",
+"<b>Construction notice:</b> results are estimates for buying materials. Check measurements and real consumption before buying, and do not skip a professional for structure and installations.",
+"<b>Aviso de obra:</b> los resultados son estimaciones para comprar material. Verifica medidas y consumos reales antes de comprar, y no prescindas de un profesional en estructura e instalaciones."),
+all:L("Todas","All","Todas"),
+back:L("← Todas as ferramentas","← All tools","← Todas las herramientas"),
+fill:L("Preencha as medidas para ver o resultado.","Fill in the measurements to see the result.","Completa las medidas para ver el resultado."),
+waste:L("Margem de perda (%)","Waste margin (%)","Margen de pérdida (%)"),
+length:L("Comprimento (m)","Length (m)","Largo (m)"),
+width:L("Largura (m)","Width (m)","Ancho (m)"),
+height:L("Altura (m)","Height (m)","Altura (m)"),
+area:L("Área (m²)","Area (m²)","Área (m²)"),
+copy:L("Copiar resultado","Copy result","Copiar resultado"),
+copied:L("Resultado copiado ✓","Result copied ✓","Resultado copiado ✓"),
+seoH2a:L("Calculadoras de obra e casa grátis, com margem de perda","Free home and construction calculators, with waste margins","Calculadoras de obra y casa gratis, con margen de pérdida"),
+seoPa:L("O BambuCasa reúne as calculadoras de obra e casa mais procuradas em um só lugar, sem cadastro e sem custo: calculadora de tinta que mostra quantos litros de tinta por metro quadrado e quantas latas comprar para uma parede ou um ambiente inteiro, já descontando portas e janelas e contando as demãos; calculadora de piso e revestimento com metros quadrados, caixas, argamassa e rejunte; calculadora de concreto com cimento, areia, brita e água por traço, para laje, piso, viga ou fundação; calculadora de quantos tijolos por metro quadrado para bloco cerâmico, bloco de concreto e tijolo maciço; consumo de energia em kWh de cada aparelho da casa, com o custo por mês na sua tarifa; lista de mudança completa em checklist; areia e cimento para reboco e contrapiso por espessura e traço; e quantas telhas por metro quadrado conforme o tipo de telha e a inclinação do telhado.",
+"BambuCasa brings the most searched home and construction calculators together in one place, free and with no sign-up: a paint calculator showing how many liters of paint per square meter and how many cans to buy for a wall or a whole room, already subtracting doors and windows and counting coats; a flooring and tile calculator with square meters, boxes, mortar and grout; a concrete calculator with cement, sand, gravel and water by mix ratio, for slabs, floors, beams or foundations; a calculator for how many bricks per square meter for ceramic block, concrete block and solid brick; energy consumption in kWh for each appliance at home, with monthly cost at your tariff; a complete moving checklist; sand and cement for plaster and subfloor by thickness and mix; and how many roof tiles per square meter by tile type and roof slope.",
+"BambuCasa reúne las calculadoras de obra y casa más buscadas en un solo lugar, gratis y sin registro: calculadora de pintura que muestra cuántos litros de pintura por metro cuadrado y cuántas latas comprar para una pared o un ambiente entero, descontando puertas y ventanas y contando las manos; calculadora de piso y revestimiento con metros cuadrados, cajas, mortero y fragua; calculadora de hormigón con cemento, arena, grava y agua por dosificación, para losa, piso, viga o cimentación; calculadora de cuántos ladrillos por metro cuadrado para bloque cerámico, bloque de hormigón y ladrillo macizo; consumo de energía en kWh de cada aparato de la casa, con el costo mensual según tu tarifa; lista de mudanza completa en checklist; arena y cemento para revoque y contrapiso por espesor y dosificación; y cuántas tejas por metro cuadrado según el tipo de teja y la inclinación del techo."),
+seoPb:L("Cada ferramenta mostra a fórmula e o consumo médio que usa, e quase todas têm campo de margem de perda ou quebra, porque em obra sempre sobra corte, respingo e peça trincada. Os cálculos acontecem no seu navegador e as medidas que você digita não são enviadas para nenhum servidor de cálculo; o site usa Google Analytics e anúncios do AdSense. Os resultados são estimativas para compra de material: confira o rendimento no rótulo do produto e, em estrutura, fundação e instalações, conte com um engenheiro, arquiteto ou pedreiro experiente.",
+"Each tool shows the formula and average consumption it uses, and almost all have a waste or breakage margin field, because construction always involves cuts, splashes and cracked pieces. Calculations happen in your browser and the measurements you type are not sent to any calculation server; the site uses Google Analytics and AdSense ads. Results are estimates for buying materials: check the coverage on the product label and, for structure, foundations and installations, rely on an engineer, architect or experienced mason.",
+"Cada herramienta muestra la fórmula y el consumo medio que usa, y casi todas tienen campo de margen de pérdida o rotura, porque en obra siempre hay cortes, salpicaduras y piezas fisuradas. Los cálculos ocurren en tu navegador y las medidas que escribes no se envían a ningún servidor de cálculo; el sitio usa Google Analytics y anuncios de AdSense. Los resultados son estimaciones para comprar material: verifica el rendimiento en la etiqueta del producto y, en estructura, cimentación e instalaciones, cuenta con un ingeniero, arquitecto o albañil experimentado."),
+seoH2b:L("Perguntas frequentes","Frequently asked questions","Preguntas frecuentes"),
+footer:L("BambuCasa · calculadoras de obra e casa grátis, direto no navegador.","BambuCasa · free home and construction calculators, right in your browser.","BambuCasa · calculadoras de obra y casa gratis, directo en el navegador."),
+footerDisc:L("Estimativas para compra de material, com fórmulas e consumos médios citados em cada ferramenta. Confira medidas e rendimento do produto antes de comprar; estrutura e instalações pedem um profissional.",
+"Estimates for buying materials, with formulas and average consumption cited in each tool. Check measurements and product coverage before buying; structure and installations need a professional.",
+"Estimaciones para comprar material, con fórmulas y consumos medios citados en cada herramienta. Verifica medidas y rendimiento del producto antes de comprar; estructura e instalaciones requieren un profesional.")
+};
+var FAQ=[
+[L("Quantos litros de tinta por metro quadrado?","How many liters of paint per square meter?","¿Cuántos litros de pintura por metro cuadrado?"),
+ L("Uma tinta acrílica comum rende cerca de 10 m² por litro por demão em parede lisa e já selada. Para 40 m² de parede com 2 demãos, são 80 m² de pintura, ou seja, cerca de 8 litros, mais uma margem de perda de 10%. O rendimento exato vem no rótulo da lata e cai em parede porosa, com massa nova ou cor muito diferente da atual.",
+   "A common acrylic paint covers about 10 m² per liter per coat on a smooth, already sealed wall. For 40 m² of wall with 2 coats, that is 80 m² of painting, or about 8 liters, plus a 10% waste margin. Exact coverage is on the can label and drops on porous walls, fresh filler or a very different color.",
+   "Una pintura acrílica común rinde unos 10 m² por litro por mano en pared lisa y ya sellada. Para 40 m² de pared con 2 manos, son 80 m² de pintura, es decir, unos 8 litros, más un margen de pérdida del 10%. El rendimiento exacto viene en la etiqueta de la lata y baja en pared porosa, con masilla nueva o color muy distinto del actual.")],
+[L("Quantos tijolos por metro quadrado?","How many bricks per square meter?","¿Cuántos ladrillos por metro cuadrado?"),
+ L("Depende do tamanho do tijolo ou bloco e da junta de argamassa. Um bloco cerâmico de 9×19×19 cm assentado deitado, com junta de 1 cm, rende cerca de 25 peças por m². Um bloco de concreto de 14×19×39 cm rende cerca de 12,5 peças por m². A calculadora considera as medidas da peça, a junta e uma margem de quebra.",
+   "It depends on the brick or block size and the mortar joint. A 9×19×19 cm ceramic block laid flat, with a 1 cm joint, yields about 25 pieces per m². A 14×19×39 cm concrete block yields about 12.5 pieces per m². The calculator accounts for piece size, joint and a breakage margin.",
+   "Depende del tamaño del ladrillo o bloque y de la junta de mortero. Un bloque cerámico de 9×19×19 cm asentado acostado, con junta de 1 cm, rinde unas 25 piezas por m². Un bloque de hormigón de 14×19×39 cm rinde unas 12,5 piezas por m². La calculadora considera las medidas de la pieza, la junta y un margen de rotura.")],
+[L("Quantos sacos de cimento por metro cúbico de concreto?","How many bags of cement per cubic meter of concrete?","¿Cuántas bolsas de cemento por metro cúbico de hormigón?"),
+ L("No traço 1:2:3 (cimento:areia:brita, em volume), 1 m³ de concreto consome aproximadamente 7,4 sacos de cimento de 50 kg (compre 8), 0,5 m³ de areia e 0,75 m³ de brita. Traços mais fortes, como 1:1,5:3, passam de 8 sacos por m³; traços fracos, como 1:3:4, ficam perto de 5 sacos.",
+   "In a 1:2:3 mix (cement:sand:gravel, by volume), 1 m³ of concrete uses approximately 7.4 bags of cement of 50 kg (buy 8), 0.5 m³ of sand and 0.75 m³ of gravel. Stronger mixes, like 1:1.5:3, exceed 8 bags per m³; lean mixes, like 1:3:4, are close to 5 bags.",
+   "En la dosificación 1:2:3 (cemento:arena:grava, en volumen), 1 m³ de hormigón consume aproximadamente 7,4 bolsas de cemento de 50 kg (compra 8), 0,5 m³ de arena y 0,75 m³ de grava. Dosificaciones más fuertes, como 1:1,5:3, pasan de 8 bolsas por m³; las débiles, como 1:3:4, quedan cerca de 5 bolsas.")],
+[L("Como calcular o consumo de energia de um aparelho em kWh?","How do you calculate an appliance's energy use in kWh?","¿Cómo calcular el consumo de energía de un aparato en kWh?"),
+ L("Multiplique a potência em watts pelas horas de uso por dia e pelos dias no mês, e divida por 1.000. Um chuveiro de 5.500 W usado 30 minutos por dia consome 5.500 × 0,5 × 30 ÷ 1.000 = 82,5 kWh por mês. Para o custo, multiplique os kWh pela tarifa da sua conta de luz, em R$ por kWh.",
+   "Multiply the power in watts by hours of use per day and days per month, then divide by 1,000. A 5,500 W shower used 30 minutes a day consumes 5,500 × 0.5 × 30 ÷ 1,000 = 82.5 kWh per month. For the cost, multiply kWh by the tariff on your electricity bill, in R$ per kWh.",
+   "Multiplica la potencia en watts por las horas de uso por día y por los días del mes, y divide por 1.000. Una ducha de 5.500 W usada 30 minutos por día consume 5.500 × 0,5 × 30 ÷ 1.000 = 82,5 kWh por mes. Para el costo, multiplica los kWh por la tarifa de tu factura de luz, en R$ por kWh.")],
+[L("Quantas telhas por metro quadrado de telhado?","How many roof tiles per square meter?","¿Cuántas tejas por metro cuadrado de techo?"),
+ L("Telha portuguesa rende cerca de 17 peças por m², a romana cerca de 16 e a francesa cerca de 16. Lembre que a área do telhado é maior que a área da planta da casa por causa da inclinação: com 30% de inclinação, a área real é cerca de 4,4% maior. Some uma margem de quebra de 5% a 10%.",
+   "Portuguese tiles yield about 17 pieces per m², Roman about 16 and French about 16. Remember the roof area is larger than the house footprint because of the slope: at 30% slope, the real area is about 4.4% larger. Add a 5% to 10% breakage margin.",
+   "La teja portuguesa rinde unas 17 piezas por m², la romana unas 16 y la francesa unas 16. Recuerda que el área del techo es mayor que el área de la planta por la inclinación: con 30% de inclinación, el área real es cerca de 4,4% mayor. Suma un margen de rotura del 5% al 10%.")],
+[L("As calculadoras do BambuCasa substituem um profissional de obra?","Do BambuCasa calculators replace a construction professional?","¿Las calculadoras de BambuCasa sustituyen a un profesional de obra?"),
+ L("Não. Os resultados são estimativas para compra de material, com fórmulas e consumos médios citados em cada ferramenta. Estrutura, fundação e instalações devem ser dimensionadas e acompanhadas por engenheiro, arquiteto ou pedreiro experiente, e os consumos reais variam com o material e a execução.",
+   "No. Results are estimates for buying materials, with formulas and average consumption cited in each tool. Structure, foundations and installations should be designed and supervised by an engineer, architect or experienced mason, and real consumption varies with material and workmanship.",
+   "No. Los resultados son estimaciones para comprar material, con fórmulas y consumos medios citados en cada herramienta. Estructura, cimentación e instalaciones deben ser dimensionadas y acompañadas por ingeniero, arquitecto o albañil experimentado, y los consumos reales varían con el material y la ejecución.")]
+];
+var CATS={finish:L("Pintura e acabamento","Paint & finishing","Pintura y acabado"),
+structure:L("Estrutura e alvenaria","Structure & masonry","Estructura y mampostería"),
+daily:L("Casa no dia a dia","Everyday home","Casa en el día a día")};
+var FAMILY=[["Portal","https://mariobignami.github.io/"],["BambuPDF","https://mariobignami.github.io/bambupdf/"],["BambuVídeo","https://mariobignami.github.io/bambu-video/"],["BambuÁudio","https://mariobignami.github.io/bambu-audio/"],["BambuFoto","https://mariobignami.github.io/bambu-foto/"],["BambuQR","https://mariobignami.github.io/bambu-qr/"],["BambuCurrículo","https://mariobignami.github.io/bambu-curriculo/"],["BambuCalc","https://mariobignami.github.io/bambu-calc/"],["BambuDev","https://mariobignami.github.io/bambu-dev/"],["BambuNegócio","https://mariobignami.github.io/bambu-negocio/"],["BambuTexto","https://mariobignami.github.io/bambu-texto/"],["BambuMoeda","https://mariobignami.github.io/bambu-moeda/"],["BambuFesta","https://mariobignami.github.io/bambu-festa/"],["BambuSaúde","https://mariobignami.github.io/bambu-saude/"],["BambuMeme","https://mariobignami.github.io/bambu-meme/"],["BambuEstudo","https://mariobignami.github.io/bambu-estudo/"],["BambuCasa","https://mariobignami.github.io/bambu-casa/"],["BambuReceita","https://mariobignami.github.io/bambu-receita/"],["FipeFácil","https://mariobignami.github.io/fipefacil/"]];
+
+function fieldHTML(id,label,attrs){return '<div class="field"><label for="'+id+'">'+esc(label)+'</label><input id="'+id+'" '+(attrs||"")+'></div>';}
+function numField(id,label,placeholder,value){return fieldHTML(id,label,'type="text" inputmode="decimal" autocomplete="off" placeholder="'+esc(placeholder||"")+'"'+(value!=null?' value="'+esc(value)+'"':""));}
+function segHTML(id,label,options){var h='<div class="field"><label>'+esc(label)+'</label><div class="seg" id="'+id+'" role="group">';
+options.forEach(function(o,i){h+='<button type="button" data-val="'+esc(o[0])+'" aria-pressed="'+(i===0?"true":"false")+'">'+esc(o[1])+'</button>';});
+return h+"</div></div>";}
+function segVal(root,id){var b=$("#"+id+' button[aria-pressed="true"]',root);return b?b.dataset.val:null;}
+function wireSeg(root,id,onchange){$$("#"+id+" button",root).forEach(function(b){b.addEventListener("click",function(){
+$$("#"+id+" button",root).forEach(function(x){x.setAttribute("aria-pressed","false");});
+b.setAttribute("aria-pressed","true");onchange();});});}
+function selectHTML(id,label,options,selected){var h='<div class="field"><label for="'+id+'">'+esc(label)+'</label><select id="'+id+'">';
+options.forEach(function(o){h+='<option value="'+esc(o[0])+'"'+(String(o[0])===String(selected)?" selected":"")+">"+esc(o[1])+"</option>";});
+return h+"</select></div>";}
+function statHTML(value,label){return '<div class="stat"><b>'+esc(value)+"</b><span>"+esc(label)+"</span></div>";}
+function copyBtnHTML(){return '<div class="btn-row"><button class="btn" id="copyBtn" disabled>'+esc(t(UI.copy))+"</button></div>";}
+function wireCopy(root,getText){var btn=$("#copyBtn",root);if(!btn)return;
+btn.addEventListener("click",function(){var txt=getText();if(!txt)return;
+function done(){toast(t(UI.copied));}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){});}
+else{var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();
+try{document.execCommand("copy");done();}catch(e){}document.body.removeChild(ta);}});}
+function setCopyEnabled(root,on){var btn=$("#copyBtn",root);if(btn)btn.disabled=!on;}
+function val(root,id){var el=$("#"+id,root);return el?parseNum(el.value):NaN;}
+function onInput(root,fn){$$("input,select",root).forEach(function(i){i.addEventListener("input",fn);i.addEventListener("change",fn);});}
+
+var ICONS={
+paint:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="13" height="6" rx="1"/><path d="M16 7h3a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-7v3"/><rect x="10" y="16" width="4" height="5" rx="1"/></svg>',
+floor:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6"/></svg>',
+concrete:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20v-6l6-8 6 8v6"/><path d="M6 14h12"/></svg>',
+brick:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9.7h18M3 14.3h18M9 5v4.7M15 9.7v4.6M9 14.3V19"/></svg>',
+energy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>',
+moving:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>',
+plaster:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-8.5 8.5a2.1 2.1 0 0 1-3-3L14 4z"/><path d="M12 6l6 6M4 21h7"/></svg>',
+roof:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>'};
+</script>
+<script>
+"use strict";
+var TOOLS=[
+{id:"tinta",cat:"finish",icon:"paint",
+name:L("Calculadora de tinta","Paint Calculator","Calculadora de pintura"),
+desc:L("Litros e latas para parede ou ambiente, com demãos, portas e janelas descontadas.","Liters and cans for a wall or room, with coats, doors and windows subtracted.","Litros y latas para pared o ambiente, con manos, puertas y ventanas descontadas."),
+render:function(root){
+var S={mode:L("O que vai pintar?","What are you painting?","¿Qué vas a pintar?"),
+wall:L("Parede(s)","Wall(s)","Pared(es)"),room:L("Ambiente","Room","Ambiente"),
+wallWidth:L("Largura da parede (m)","Wall width (m)","Ancho de la pared (m)"),
+wallCount:L("Quantidade de paredes","Number of walls","Cantidad de paredes"),
+roomLength:L("Comprimento do ambiente (m)","Room length (m)","Largo del ambiente (m)"),
+roomWidth:L("Largura do ambiente (m)","Room width (m)","Ancho del ambiente (m)"),
+ceiling:L("Pé-direito (m)","Ceiling height (m)","Altura del techo (m)"),
+paintCeiling:L("Incluir teto?","Include ceiling?","¿Incluir techo?"),
+yes:L("Sim","Yes","Sí"),no:L("Não","No","No"),
+doors:L("Portas (qtd)","Doors (qty)","Puertas (cant.)"),
+windows:L("Janelas (qtd)","Windows (qty)","Ventanas (cant.)"),
+coats:L("Demãos","Coats","Manos"),
+coverage:L("Rendimento (m²/litro/demão)","Coverage (m²/liter/coat)","Rendimiento (m²/litro/mano)"),
+netArea:L("Área a pintar","Area to paint","Área a pintar"),
+liters:L("Tinta necessária","Paint needed","Pintura necesaria"),
+combo:L("Combinação sugerida","Suggested combination","Combinación sugerida"),
+can18:L("lata(s) de 18 L","can(s) of 18 L","lata(s) de 18 L"),
+gal36:L("galão(ões) de 3,6 L","gallon(s) of 3.6 L","galón(es) de 3,6 L"),
+qt09:L("quarto(s) de 0,9 L","quart(s) of 0.9 L","cuarto(s) de 0,9 L"),
+orOnly:L("Ou só um tamanho","Or a single size","O solo un tamaño"),
+total:L("Total comprado","Total purchased","Total comprado"),
+source:L("Fórmula: litros = área líquida × demãos ÷ rendimento, com a margem de perda. Porta padrão descontada: 1,68 m² (0,80×2,10 m); janela padrão: 1,44 m² (1,20×1,20 m). Rendimento típico de tinta acrílica: 10 m²/L por demão em parede selada; confira o rótulo. Parede nova, porosa ou com massa pede selador e rende menos.",
+"Formula: liters = net area × coats ÷ coverage, plus the waste margin. Standard door subtracted: 1.68 m² (0.80×2.10 m); standard window: 1.44 m² (1.20×1.20 m). Typical acrylic paint coverage: 10 m²/L per coat on a sealed wall; check the label. New, porous or filled walls need sealer and cover less.",
+"Fórmula: litros = área neta × manos ÷ rendimiento, con el margen de pérdida. Puerta estándar descontada: 1,68 m² (0,80×2,10 m); ventana estándar: 1,44 m² (1,20×1,20 m). Rendimiento típico de pintura acrílica: 10 m²/L por mano en pared sellada; verifica la etiqueta. Pared nueva, porosa o con masilla pide sellador y rinde menos.")};
+root.innerHTML='<div class="panel"><div class="opts">'+segHTML("fMode",t(S.mode),[["wall",t(S.wall)],["room",t(S.room)]])+"</div>"+
+'<div class="opts" id="wallFields" style="margin-top:12px">'+numField("fWallWidth",t(S.wallWidth),"4")+numField("fWallHeight",t(UI.height),"2,70")+numField("fWallCount",t(S.wallCount),"1","1")+"</div>"+
+'<div class="opts" id="roomFields" style="margin-top:12px" hidden>'+numField("fRoomLength",t(S.roomLength),"4")+numField("fRoomWidth",t(S.roomWidth),"3")+numField("fCeiling",t(S.ceiling),"2,70","2,70")+segHTML("fPaintCeiling",t(S.paintCeiling),[["no",t(S.no)],["yes",t(S.yes)]])+"</div>"+
+'<div class="opts" style="margin-top:12px">'+numField("fDoors",t(S.doors),"1","0")+numField("fWindows",t(S.windows),"1","0")+
+numField("fCoats",t(S.coats),"2","2")+numField("fCoverage",t(S.coverage),"10","10")+numField("fWaste",t(UI.waste),"10","10")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+var summary=null;
+function calc(){
+var mode=segVal(root,"fMode");
+$("#wallFields",root).hidden=mode!=="wall";
+$("#roomFields",root).hidden=mode!=="room";
+var gross;
+if(mode==="wall"){var w=val(root,"fWallWidth"),h=val(root,"fWallHeight"),n=val(root,"fWallCount");
+gross=(w>0&&h>0&&n>0)?w*h*n:NaN;}
+else{var rl=val(root,"fRoomLength"),rw=val(root,"fRoomWidth"),ch=val(root,"fCeiling");
+gross=(rl>0&&rw>0&&ch>0)?2*(rl+rw)*ch+(segVal(root,"fPaintCeiling")==="yes"?rl*rw:0):NaN;}
+var doors=val(root,"fDoors")||0,windows=val(root,"fWindows")||0;
+var coats=val(root,"fCoats"),coverage=val(root,"fCoverage"),waste=val(root,"fWaste")||0;
+var panel=$("#resultPanel",root);
+var net=gross-doors*1.68-windows*1.44;
+if(!(net>0&&coats>0&&coverage>0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=paintCalc(net,coats,coverage,waste);
+var combo=paintCombo(r.liters);
+var parts=[];
+if(combo.cans18)parts.push(combo.cans18+" "+t(S.can18));
+if(combo.gallons36)parts.push(combo.gallons36+" "+t(S.gal36));
+if(combo.quarts09)parts.push(combo.quarts09+" "+t(S.qt09));
+panel.innerHTML='<div class="stats">'+statHTML(fmt(r.area,1)+" m²",t(S.netArea))+
+statHTML(fmt(r.liters,1)+" L",t(S.liters))+
+statHTML(fmt(combo.total,1)+" L",t(S.total))+"</div>"+
+'<p class="result-note"><b>'+esc(t(S.combo))+":</b> "+esc(parts.join(" + "))+"</p>"+
+'<p class="result-note">'+esc(t(S.orOnly))+": "+fmt(r.cans18)+" × 18 L · "+fmt(r.gallons36)+" × 3,6 L · "+fmt(r.quarts09)+" × 0,9 L</p>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(this.name)+" — "+t(S.netArea)+": "+fmt(r.area,1)+" m² · "+t(S.liters)+": "+fmt(r.liters,1)+" L · "+parts.join(" + ");
+setCopyEnabled(root,true);}
+var self=this;
+wireSeg(root,"fMode",calc);wireSeg(root,"fPaintCeiling",calc);
+onInput(root,calc);
+wireCopy(root,function(){return summary;});
+calc();}},
+
+{id:"piso",cat:"finish",icon:"floor",
+name:L("Piso e revestimento","Flooring & Tile","Piso y revestimiento"),
+desc:L("Metros quadrados, caixas, argamassa e rejunte com margem de corte.","Square meters, boxes, mortar and grout with a cutting margin.","Metros cuadrados, cajas, mortero y fragua con margen de corte."),
+render:function(root){
+var S={mode:L("Como informar a área?","How to enter the area?","¿Cómo informar el área?"),
+dims:L("Medidas","Measurements","Medidas"),direct:L("Área direta","Direct area","Área directa"),
+box:L("Rendimento da caixa (m²)","Box coverage (m²)","Rendimiento de la caja (m²)"),
+mortar:L("Argamassa (kg/m²)","Mortar (kg/m²)","Mortero (kg/m²)"),
+grout:L("Rejunte (kg/m²)","Grout (kg/m²)","Fragua (kg/m²)"),
+buyArea:L("Área a comprar","Area to buy","Área a comprar"),
+boxes:L("Caixas","Boxes","Cajas"),
+mortarTotal:L("Argamassa (sacos de 20 kg)","Mortar (20 kg bags)","Mortero (bolsas de 20 kg)"),
+groutTotal:L("Rejunte (sacos de 5 kg)","Grout (5 kg bags)","Fragua (bolsas de 5 kg)"),
+kg:L("kg","kg","kg"),
+source:L("Fórmula: área a comprar = área × (1 + margem de corte); caixas = área a comprar ÷ rendimento da caixa, arredondado para cima. Consumo típico de argamassa colante: 4 a 6 kg/m² (piso) e até 8 kg/m² em peças grandes com dupla colagem. Rejunte varia com o tamanho da peça e a largura da junta: 0,3 a 1,0 kg/m². Confira a embalagem.",
+"Formula: area to buy = area × (1 + cutting margin); boxes = area to buy ÷ box coverage, rounded up. Typical tile mortar use: 4 to 6 kg/m² (floor) and up to 8 kg/m² for large tiles with back-buttering. Grout varies with tile size and joint width: 0.3 to 1.0 kg/m². Check the packaging.",
+"Fórmula: área a comprar = área × (1 + margen de corte); cajas = área a comprar ÷ rendimiento de la caja, redondeado hacia arriba. Consumo típico de mortero adhesivo: 4 a 6 kg/m² (piso) y hasta 8 kg/m² en piezas grandes con doble encolado. La fragua varía con el tamaño de la pieza y el ancho de la junta: 0,3 a 1,0 kg/m². Verifica el embalaje.")};
+root.innerHTML='<div class="panel"><div class="opts">'+segHTML("fMode",t(S.mode),[["dims",t(S.dims)],["direct",t(S.direct)]])+"</div>"+
+'<div class="opts" id="dimFields" style="margin-top:12px">'+numField("fLength",t(UI.length),"5")+numField("fWidth",t(UI.width),"4")+"</div>"+
+'<div class="opts" id="areaFields" style="margin-top:12px" hidden>'+numField("fArea",t(UI.area),"20")+"</div>"+
+'<div class="opts" style="margin-top:12px">'+numField("fBox",t(S.box),"2,5","2,5")+numField("fWaste",t(UI.waste),"10","10")+
+numField("fMortar",t(S.mortar),"5","5")+numField("fGrout",t(S.grout),"0,5","0,5")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+var summary=null;var self=this;
+function calc(){
+var mode=segVal(root,"fMode");
+$("#dimFields",root).hidden=mode!=="dims";
+$("#areaFields",root).hidden=mode!=="direct";
+var area=mode==="dims"?val(root,"fLength")*val(root,"fWidth"):val(root,"fArea");
+var box=val(root,"fBox"),waste=val(root,"fWaste")||0;
+var mortar=val(root,"fMortar"),grout=val(root,"fGrout");
+var panel=$("#resultPanel",root);
+if(!(area>0&&box>0&&mortar>=0&&grout>=0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=floorCalc(area,box,waste,mortar,grout);
+panel.innerHTML='<div class="stats">'+statHTML(fmt(r.area,1)+" m²",t(UI.area))+
+statHTML(fmt(r.buyArea,1)+" m²",t(S.buyArea))+
+statHTML(fmt(r.boxes),t(S.boxes))+
+statHTML(fmt(r.mortarBags20),t(S.mortarTotal))+
+statHTML(fmt(r.groutBags5),t(S.groutTotal))+"</div>"+
+'<p class="result-note">'+esc(t(S.mortar))+": <b>"+fmt(r.mortarKg,0)+" "+t(S.kg)+"</b> · "+esc(t(S.grout))+": <b>"+fmt(r.groutKg,1)+" "+t(S.kg)+"</b></p>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+fmt(r.area,1)+" m² · "+t(S.boxes)+": "+fmt(r.boxes)+" · "+t(S.mortarTotal)+": "+fmt(r.mortarBags20)+" · "+t(S.groutTotal)+": "+fmt(r.groutBags5);
+setCopyEnabled(root,true);}
+wireSeg(root,"fMode",calc);
+onInput(root,calc);
+wireCopy(root,function(){return summary;});
+calc();}},
+
+{id:"concreto",cat:"structure",icon:"concrete",
+name:L("Calculadora de concreto","Concrete Calculator","Calculadora de hormigón"),
+desc:L("Cimento, areia, brita e água por traço, para laje, piso, viga ou fundação.","Cement, sand, gravel and water by mix ratio, for slabs, floors, beams or foundations.","Cemento, arena, grava y agua por dosificación, para losa, piso, viga o cimentación."),
+render:function(root){
+var S={mode:L("Como informar o volume?","How to enter the volume?","¿Cómo informar el volumen?"),
+dims:L("Medidas da peça","Piece measurements","Medidas de la pieza"),direct:L("Volume direto","Direct volume","Volumen directo"),
+thickness:L("Espessura (m)","Thickness (m)","Espesor (m)"),
+volume:L("Volume de concreto (m³)","Concrete volume (m³)","Volumen de hormigón (m³)"),
+mix:L("Traço (cimento : areia : brita)","Mix (cement : sand : gravel)","Dosificación (cemento : arena : grava)"),
+cement:L("Cimento (sacos de 50 kg)","Cement (50 kg bags)","Cemento (bolsas de 50 kg)"),
+sand:L("Areia","Sand","Arena"),gravel:L("Brita","Gravel","Grava"),water:L("Água (aprox.)","Water (approx.)","Agua (aprox.)"),
+mixes:[["1,2,3","1 : 2 : 3 — "+t(L("uso geral, laje e piso","general use, slab and floor","uso general, losa y piso"))],
+["1,1.5,3","1 : 1,5 : 3 — "+t(L("mais forte, viga e pilar","stronger, beam and column","más fuerte, viga y pilar"))],
+["1,2,2","1 : 2 : 2 — "+t(L("forte","strong","fuerte"))],
+["1,2.5,3.5","1 : 2,5 : 3,5 — "+t(L("médio","medium","medio"))],
+["1,3,3","1 : 3 : 3 — "+t(L("fundação e contrapiso","foundation and subfloor","cimentación y contrapiso"))],
+["1,3,4","1 : 3 : 4 — "+t(L("fraco, base e enchimento","lean, base and fill","débil, base y relleno"))]],
+source:L("Método do volume seco: volume seco = volume do concreto × 1,54, repartido pelo traço. Densidades usadas: cimento 1.440 kg/m³; água com relação água/cimento de 0,5. No traço 1:2:3, 1 m³ leva cerca de 7,4 sacos de cimento, 0,5 m³ de areia e 0,75 m³ de brita. Concreto estrutural deve seguir projeto e norma (ABNT NBR 6118); esta conta é estimativa de compra.",
+"Dry volume method: dry volume = concrete volume × 1.54, split by the mix ratio. Densities used: cement 1,440 kg/m³; water at a 0.5 water/cement ratio. In a 1:2:3 mix, 1 m³ takes about 7.4 bags of cement, 0.5 m³ of sand and 0.75 m³ of gravel. Structural concrete must follow design and code; this is a purchase estimate.",
+"Método del volumen seco: volumen seco = volumen del hormigón × 1,54, repartido por la dosificación. Densidades usadas: cemento 1.440 kg/m³; agua con relación agua/cemento de 0,5. En la dosificación 1:2:3, 1 m³ lleva unas 7,4 bolsas de cemento, 0,5 m³ de arena y 0,75 m³ de grava. El hormigón estructural debe seguir proyecto y norma; esta cuenta es una estimación de compra.")};
+var mixOpts=S.mixes.map(function(m){return [m[0],m[1]];});
+root.innerHTML='<div class="panel"><div class="opts">'+segHTML("fMode",t(S.mode),[["dims",t(S.dims)],["direct",t(S.direct)]])+"</div>"+
+'<div class="opts" id="dimFields" style="margin-top:12px">'+numField("fLength",t(UI.length),"5")+numField("fWidth",t(UI.width),"4")+numField("fThickness",t(S.thickness),"0,10")+"</div>"+
+'<div class="opts" id="volFields" style="margin-top:12px" hidden>'+numField("fVolume",t(S.volume),"1")+"</div>"+
+'<div class="opts" style="margin-top:12px">'+selectHTML("fMix",t(S.mix),mixOpts,"1,2,3")+numField("fWaste",t(UI.waste),"5","5")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+var summary=null;var self=this;
+function calc(){
+var mode=segVal(root,"fMode");
+$("#dimFields",root).hidden=mode!=="dims";
+$("#volFields",root).hidden=mode!=="direct";
+var volume=mode==="dims"?val(root,"fLength")*val(root,"fWidth")*val(root,"fThickness"):val(root,"fVolume");
+var ratio=$("#fMix",root).value.split(",").map(parseFloat);
+var waste=val(root,"fWaste")||0;
+var panel=$("#resultPanel",root);
+if(!(volume>0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=concreteCalc(volume,ratio,waste);
+panel.innerHTML='<div class="stats">'+statHTML(fmt(r.volume,2)+" m³",t(S.volume))+
+statHTML(fmt(r.cementBags50),t(S.cement))+
+statHTML(fmt(r.sandM3,2)+" m³",t(S.sand))+
+statHTML(fmt(r.gravelM3,2)+" m³",t(S.gravel))+
+statHTML(fmt(r.waterL,0)+" L",t(S.water))+"</div>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+fmt(r.volume,2)+" m³ · "+t(S.cement)+": "+fmt(r.cementBags50)+" · "+t(S.sand)+": "+fmt(r.sandM3,2)+" m³ · "+t(S.gravel)+": "+fmt(r.gravelM3,2)+" m³ · "+t(S.water)+": "+fmt(r.waterL,0)+" L";
+setCopyEnabled(root,true);}
+wireSeg(root,"fMode",calc);
+onInput(root,calc);
+wireCopy(root,function(){return summary;});
+calc();}},
+
+{id:"tijolos",cat:"structure",icon:"brick",
+name:L("Tijolos e blocos por m²","Bricks & Blocks per m²","Ladrillos y bloques por m²"),
+desc:L("Quantas peças para a parede, por tipo de tijolo ou bloco, com junta e quebra.","How many pieces for the wall, by brick or block type, with joint and breakage.","Cuántas piezas para la pared, por tipo de ladrillo o bloque, con junta y rotura."),
+render:function(root){
+var S={type:L("Tipo de peça","Piece type","Tipo de pieza"),
+types:[["19,19,9",L("Bloco cerâmico 9×19×19 cm (deitado)","Ceramic block 9×19×19 cm (flat)","Bloque cerámico 9×19×19 cm (acostado)")],
+["19,29,9",L("Bloco cerâmico 9×19×29 cm (deitado)","Ceramic block 9×19×29 cm (flat)","Bloque cerámico 9×19×29 cm (acostado)")],
+["39,19,14",L("Bloco de concreto 14×19×39 cm","Concrete block 14×19×39 cm","Bloque de hormigón 14×19×39 cm")],
+["39,19,9",L("Bloco de concreto 9×19×39 cm","Concrete block 9×19×39 cm","Bloque de hormigón 9×19×39 cm")],
+["20,10,10",L("Tijolo maciço 5×10×20 cm (deitado, parede de 10)","Solid brick 5×10×20 cm (flat, 10 cm wall)","Ladrillo macizo 5×10×20 cm (acostado, pared de 10)")],
+["20,5,20",L("Tijolo maciço 5×10×20 cm (em pé, parede de 20)","Solid brick 5×10×20 cm (on edge, 20 cm wall)","Ladrillo macizo 5×10×20 cm (de canto, pared de 20)")],
+["custom",L("Medida personalizada","Custom size","Medida personalizada")]],
+wallLength:L("Comprimento da parede (m)","Wall length (m)","Largo de la pared (m)"),
+openings:L("Descontar portas/janelas (m²)","Subtract doors/windows (m²)","Descontar puertas/ventanas (m²)"),
+joint:L("Junta de argamassa (cm)","Mortar joint (cm)","Junta de mortero (cm)"),
+pieceLen:L("Comprimento da peça (cm)","Piece length (cm)","Largo de la pieza (cm)"),
+pieceHeight:L("Altura da peça (cm)","Piece height (cm)","Altura de la pieza (cm)"),
+pieceThick:L("Espessura da parede (cm)","Wall thickness (cm)","Espesor de la pared (cm)"),
+perM2:L("Peças por m²","Pieces per m²","Piezas por m²"),
+pieces:L("Peças para comprar","Pieces to buy","Piezas a comprar"),
+mortar:L("Argamassa de assentamento","Laying mortar","Mortero de asentamiento"),
+source:L("Fórmula: peças por m² = 1 ÷ ((comprimento + junta) × (altura + junta)), com as medidas em metros. A argamassa é estimada pelo volume da parede menos o volume das peças, com 15% de folga. Some a margem de quebra: 5% em parede reta e até 10% com muitos cortes e vãos.",
+"Formula: pieces per m² = 1 ÷ ((length + joint) × (height + joint)), with measurements in meters. Mortar is estimated as wall volume minus piece volume, with 15% slack. Add the breakage margin: 5% on a straight wall and up to 10% with many cuts and openings.",
+"Fórmula: piezas por m² = 1 ÷ ((largo + junta) × (altura + junta)), con las medidas en metros. El mortero se estima por el volumen de la pared menos el volumen de las piezas, con 15% de holgura. Suma el margen de rotura: 5% en pared recta y hasta 10% con muchos cortes y vanos.")};
+var typeOpts=S.types.map(function(x){return [x[0],t(x[1])];});
+root.innerHTML='<div class="panel"><div class="opts">'+selectHTML("fType",t(S.type),typeOpts,"19,19,9")+"</div>"+
+'<div class="opts" id="customFields" style="margin-top:12px" hidden>'+numField("fPieceLen",t(S.pieceLen),"19")+numField("fPieceHeight",t(S.pieceHeight),"19")+numField("fPieceThick",t(S.pieceThick),"9")+"</div>"+
+'<div class="opts" style="margin-top:12px">'+numField("fWallLength",t(S.wallLength),"5")+numField("fWallHeight",t(UI.height),"2,70")+
+numField("fOpenings",t(S.openings),"0","0")+numField("fJoint",t(S.joint),"1","1")+numField("fWaste",t(UI.waste),"5","5")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+var summary=null;var self=this;
+function calc(){
+var type=$("#fType",root).value;
+$("#customFields",root).hidden=type!=="custom";
+var dims;
+if(type==="custom")dims=[val(root,"fPieceLen"),val(root,"fPieceHeight"),val(root,"fPieceThick")];
+else dims=type.split(",").map(parseFloat);
+var area=val(root,"fWallLength")*val(root,"fWallHeight")-(val(root,"fOpenings")||0);
+var joint=val(root,"fJoint"),waste=val(root,"fWaste")||0;
+var panel=$("#resultPanel",root);
+if(!(area>0&&dims[0]>0&&dims[1]>0&&dims[2]>0&&joint>=0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=bricksCalc(area,dims[0],dims[1],joint,waste,dims[2]);
+panel.innerHTML='<div class="stats">'+statHTML(fmt(r.area,1)+" m²",t(UI.area))+
+statHTML(fmt(r.perM2,1),t(S.perM2))+
+statHTML(fmt(r.pieces),t(S.pieces))+
+statHTML(fmt(r.mortarM3,2)+" m³",t(S.mortar))+"</div>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+fmt(r.area,1)+" m² · "+fmt(r.perM2,1)+" "+t(S.perM2)+" · "+t(S.pieces)+": "+fmt(r.pieces)+" · "+t(S.mortar)+": "+fmt(r.mortarM3,2)+" m³";
+setCopyEnabled(root,true);}
+onInput(root,calc);
+wireCopy(root,function(){return summary;});
+calc();}}];
+</script>
+<script>
+"use strict";
+TOOLS.push(
+{id:"energia",cat:"daily",icon:"energy",
+name:L("Consumo de energia (kWh)","Energy Use (kWh)","Consumo de energía (kWh)"),
+desc:L("Quanto cada aparelho gasta por mês em kWh e em reais, na sua tarifa.","How much each appliance uses per month in kWh and reais, at your tariff.","Cuánto gasta cada aparato por mes en kWh y en reales, según tu tarifa."),
+render:function(root){
+var S={tariff:L("Tarifa (R$/kWh)","Tariff (R$/kWh)","Tarifa (R$/kWh)"),
+preset:L("Aparelho","Appliance","Aparato"),
+custom:L("Outro (digite ao lado)","Other (type beside)","Otro (escribe al lado)"),
+name:L("Nome","Name","Nombre"),
+watts:L("Potência (W)","Power (W)","Potencia (W)"),
+hours:L("Horas por dia","Hours per day","Horas por día"),
+days:L("Dias por mês","Days per month","Días por mes"),
+qty:L("Qtd","Qty","Cant."),
+add:L("+ Adicionar aparelho","+ Add appliance","+ Agregar aparato"),
+remove:L("Remover","Remove","Quitar"),
+perMonth:L("kWh/mês","kWh/month","kWh/mes"),
+cost:L("Custo/mês","Cost/month","Costo/mes"),
+totalKwh:L("Consumo total","Total consumption","Consumo total"),
+totalCost:L("Custo total por mês","Total cost per month","Costo total por mes"),
+totalYear:L("Custo em 12 meses","Cost over 12 months","Costo en 12 meses"),
+presets:[
+[L("Chuveiro elétrico","Electric shower","Ducha eléctrica"),5500,0.5],
+[L("Ar-condicionado 9.000 BTU","Air conditioner 9,000 BTU","Aire acondicionado 9.000 BTU"),900,8],
+[L("Ar-condicionado 12.000 BTU","Air conditioner 12,000 BTU","Aire acondicionado 12.000 BTU"),1200,8],
+[L("Geladeira","Refrigerator","Heladera"),150,24],
+[L("Freezer","Freezer","Freezer"),200,24],
+[L("TV LED 43\"","LED TV 43\"","TV LED 43\""),100,5],
+[L("Máquina de lavar","Washing machine","Lavadora"),500,1],
+[L("Micro-ondas","Microwave","Microondas"),1200,0.5],
+[L("Forno elétrico","Electric oven","Horno eléctrico"),2000,1],
+[L("Computador / notebook","Computer / laptop","Computadora / notebook"),150,8],
+[L("Ventilador","Fan","Ventilador"),60,8],
+[L("Lâmpada LED","LED bulb","Lámpara LED"),9,6],
+[L("Ferro de passar","Iron","Plancha"),1000,0.5],
+[L("Aquecedor elétrico","Electric heater","Calefactor eléctrico"),1500,4],
+[L("Secadora de roupas","Clothes dryer","Secadora de ropa"),2500,1],
+[L("Air fryer","Air fryer","Air fryer"),1500,0.5]],
+source:L("Fórmula: kWh/mês = potência (W) × horas por dia × dias no mês × quantidade ÷ 1.000. Custo = kWh × tarifa. A tarifa fica na sua conta de luz (some energia + distribuição + impostos, ou divida o valor da conta pelos kWh consumidos). Geladeira e freezer ligam e desligam sozinhos: o consumo real costuma ser bem menor que potência × 24 h. Bandeiras tarifárias e iluminação pública não estão incluídas.",
+"Formula: kWh/month = power (W) × hours per day × days per month × quantity ÷ 1,000. Cost = kWh × tariff. The tariff is on your electricity bill (add energy + distribution + taxes, or divide the bill total by kWh used). Refrigerators and freezers cycle on and off: real use is usually far below power × 24 h. Tariff flags and public lighting fees are not included.",
+"Fórmula: kWh/mes = potencia (W) × horas por día × días del mes × cantidad ÷ 1.000. Costo = kWh × tarifa. La tarifa está en tu factura de luz (suma energía + distribución + impuestos, o divide el valor de la factura por los kWh consumidos). Heladera y freezer se encienden y apagan solos: el consumo real suele ser mucho menor que potencia × 24 h. Banderas tarifarias e iluminación pública no están incluidas.")};
+var self=this;var summary=null;var rowSeq=0;
+root.innerHTML='<div class="panel"><div class="opts">'+numField("fTariff",t(S.tariff),"0,90","0,90")+"</div>"+
+'<div id="rows" style="margin-top:14px"></div>'+
+'<div class="btn-row"><button class="btn" id="addBtn">'+esc(t(S.add))+"</button></div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+function presetOpts(){var o=[["custom",t(S.custom)]];
+S.presets.forEach(function(p,i){o.push([String(i),t(p[0])+" ("+fmt(p[1])+" W)"]);});
+return o;}
+function addRow(presetIdx){
+rowSeq++;var id="r"+rowSeq;
+var div=document.createElement("div");div.className="appliance";div.id=id;
+var p=presetIdx!=null?S.presets[presetIdx]:null;
+div.innerHTML='<div class="opts">'+selectHTML(id+"Preset",t(S.preset),presetOpts(),presetIdx!=null?String(presetIdx):"custom")+
+fieldHTML(id+"Name",t(S.name),'type="text" autocomplete="off" value="'+esc(p?t(p[0]):"")+'"')+"</div>"+
+'<div class="opts" style="margin-top:10px">'+
+numField(id+"Watts",t(S.watts),"1000",p?String(p[1]):"")+
+numField(id+"Hours",t(S.hours),"1",p?String(p[2]).replace(".",","):"")+
+numField(id+"Days",t(S.days),"30","30")+
+numField(id+"Qty",t(S.qty),"1","1")+
+'<div class="field" style="flex:0 0 auto"><label>&nbsp;</label><button type="button" class="remove-btn">'+esc(t(S.remove))+"</button></div></div>";
+$("#rows",root).appendChild(div);
+var sel=$("#"+id+"Preset",div);
+sel.addEventListener("change",function(){
+if(sel.value!=="custom"){var pp=S.presets[parseInt(sel.value,10)];
+$("#"+id+"Name",div).value=t(pp[0]);
+$("#"+id+"Watts",div).value=String(pp[1]);
+$("#"+id+"Hours",div).value=String(pp[2]).replace(".",",");}
+calc();});
+$(".remove-btn",div).addEventListener("click",function(){div.remove();calc();});
+$$("input",div).forEach(function(i){i.addEventListener("input",calc);});
+return div;}
+function calc(){
+var tariff=val(root,"fTariff");
+var rows=$$(".appliance",root);
+var items=[];var totalKwh=0;
+rows.forEach(function(div){
+var name=$("input[type=text]",div).value.trim();
+var inputs=$$("input",div);
+var watts=parseNum(inputs[1].value),hours=parseNum(inputs[2].value),
+days=parseNum(inputs[3].value),qty=parseNum(inputs[4].value)||1;
+if(watts>0&&hours>0&&days>0){
+var kwh=energyKwh(watts,hours,days,qty);
+totalKwh+=kwh;
+items.push({name:name||t(S.preset),kwh:kwh,cost:tariff>0?kwh*tariff:NaN});}});
+var panel=$("#resultPanel",root);
+if(!items.length){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+items.sort(function(a,b){return b.kwh-a.kwh;});
+var totalCost=tariff>0?totalKwh*tariff:NaN;
+var table='<table class="rows"><tr><th>'+esc(t(S.preset))+'</th><th class="num">'+esc(t(S.perMonth))+'</th><th class="num">'+esc(t(S.cost))+"</th></tr>"+
+items.map(function(i){return "<tr><td>"+esc(i.name)+'</td><td class="num">'+fmt(i.kwh,1)+'</td><td class="num">'+(isFinite(i.cost)?"R$ "+fmt(i.cost,2):"—")+"</td></tr>";}).join("")+"</table>";
+panel.innerHTML='<div class="stats">'+statHTML(fmt(totalKwh,1)+" kWh",t(S.totalKwh))+
+statHTML(isFinite(totalCost)?"R$ "+fmt(totalCost,2):"—",t(S.totalCost))+
+statHTML(isFinite(totalCost)?"R$ "+fmt(totalCost*12,2):"—",t(S.totalYear))+"</div>"+
+'<div style="margin-top:14px">'+table+"</div>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+fmt(totalKwh,1)+" kWh/mês"+(isFinite(totalCost)?" · R$ "+fmt(totalCost,2)+"/mês":"")+" · "+
+items.map(function(i){return i.name+": "+fmt(i.kwh,1)+" kWh";}).join(" · ");
+setCopyEnabled(root,true);}
+$("#addBtn",root).addEventListener("click",function(){addRow(null);calc();});
+$("#fTariff",root).addEventListener("input",calc);
+addRow(0);addRow(3);addRow(1);
+wireCopy(root,function(){return summary;});
+calc();}},
+
+{id:"mudanca",cat:"daily",icon:"moving",
+name:L("Lista de mudança","Moving Checklist","Lista de mudanza"),
+desc:L("Checklist completo por cômodo, com progresso e cópia da lista.","Complete room-by-room checklist, with progress and list copy.","Checklist completo por ambiente, con progreso y copia de la lista."),
+render:function(root){
+var S={progress:L("itens conferidos","items checked","ítems marcados"),
+addPlaceholder:L("Adicionar item seu…","Add your own item…","Agregar un ítem tuyo…"),
+add:L("Adicionar","Add","Agregar"),
+reset:L("Desmarcar tudo","Uncheck all","Desmarcar todo"),
+copyList:L("Copiar lista","Copy list","Copiar lista"),
+mine:L("Meus itens","My items","Mis ítems"),
+note:L("Marque conforme for encaixotando. A lista fica só nesta tela: copie para guardar ou mandar para quem vai ajudar. Dica: fotografe cabos e conexões antes de desmontar eletrônicos e numere as caixas por cômodo.",
+"Check items as you pack. The list lives only on this screen: copy it to keep or send to whoever is helping. Tip: photograph cables and connections before unplugging electronics and number boxes by room.",
+"Marca a medida que embales. La lista queda solo en esta pantalla: cópiala para guardarla o enviarla a quien ayude. Consejo: fotografía cables y conexiones antes de desarmar electrónicos y numera las cajas por ambiente."),
+groups:[
+[L("Documentos e valores","Documents & valuables","Documentos y valores"),[
+L("Documentos pessoais e da família","Personal and family documents","Documentos personales y de la familia"),
+L("Contrato de aluguel ou escritura","Lease or deed","Contrato de alquiler o escritura"),
+L("Cartões, dinheiro e joias (levar com você)","Cards, cash and jewelry (carry with you)","Tarjetas, dinero y joyas (llevar contigo)"),
+L("Remédios de uso contínuo","Regular medication","Medicamentos de uso continuo"),
+L("Chaves da casa nova e da antiga","Keys to the new and old home","Llaves de la casa nueva y de la antigua"),
+L("Carregadores de celular e notebook","Phone and laptop chargers","Cargadores de celular y notebook")]],
+[L("Cozinha","Kitchen","Cocina"),[
+L("Geladeira (descongelar e esvaziar na véspera)","Refrigerator (defrost and empty the day before)","Heladera (descongelar y vaciar la víspera)"),
+L("Fogão ou cooktop e botijão de gás","Stove or cooktop and gas cylinder","Cocina o anafe y garrafa de gas"),
+L("Panelas, pratos, copos e talheres","Pots, plates, glasses and cutlery","Ollas, platos, vasos y cubiertos"),
+L("Eletrodomésticos pequenos","Small appliances","Electrodomésticos pequeños"),
+L("Alimentos não perecíveis","Non-perishable food","Alimentos no perecederos"),
+L("Produtos de limpeza (caixa separada e vedada)","Cleaning products (separate sealed box)","Productos de limpieza (caja separada y sellada)")]],
+[L("Quartos","Bedrooms","Dormitorios"),[
+L("Camas e colchões","Beds and mattresses","Camas y colchones"),
+L("Guarda-roupas e cômodas (esvaziar gavetas)","Wardrobes and dressers (empty drawers)","Placares y cómodas (vaciar cajones)"),
+L("Roupas em malas ou caixas por pessoa","Clothes in suitcases or boxes per person","Ropa en valijas o cajas por persona"),
+L("Roupa de cama e travesseiros","Bed linen and pillows","Ropa de cama y almohadas"),
+L("Cabides, sapatos e acessórios","Hangers, shoes and accessories","Perchas, zapatos y accesorios")]],
+[L("Sala e eletrônicos","Living room & electronics","Sala y electrónicos"),[
+L("Sofá, mesa e cadeiras","Sofa, table and chairs","Sofá, mesa y sillas"),
+L("TV e suporte (fotografar os cabos antes)","TV and mount (photograph cables first)","TV y soporte (fotografiar los cables antes)"),
+L("Roteador, videogame e cabos","Router, game console and cables","Router, consola y cables"),
+L("Livros, quadros e objetos de decoração","Books, pictures and decor","Libros, cuadros y objetos de decoración"),
+L("Cortinas e tapetes","Curtains and rugs","Cortinas y alfombras")]],
+[L("Banheiro e lavanderia","Bathroom & laundry","Baño y lavadero"),[
+L("Toalhas e itens de higiene","Towels and hygiene items","Toallas e ítems de higiene"),
+L("Máquina de lavar (travar o tambor)","Washing machine (lock the drum)","Lavadora (trabar el tambor)"),
+L("Baldes, vassoura, rodo e pano de chão","Buckets, broom, squeegee and floor cloth","Baldes, escoba, secador y trapo de piso"),
+L("Varal, pregadores e ferro de passar","Clothesline, clothespins and iron","Tendedero, broches y plancha")]],
+[L("Ferramentas e utilidades","Tools & utilities","Herramientas y utilidades"),[
+L("Caixa de ferramentas e parafusos dos móveis","Toolbox and furniture screws","Caja de herramientas y tornillos de los muebles"),
+L("Fita adesiva, plástico bolha e caixas extras","Tape, bubble wrap and spare boxes","Cinta adhesiva, plástico burbuja y cajas extra"),
+L("Lâmpadas e extensões","Light bulbs and extension cords","Lámparas y alargues"),
+L("Escada e lanterna","Ladder and flashlight","Escalera y linterna")]],
+[L("Antes e no dia da mudança","Before and on moving day","Antes y el día de la mudanza"),[
+L("Transferir ou cancelar internet, luz e água","Transfer or cancel internet, power and water","Transferir o cancelar internet, luz y agua"),
+L("Atualizar endereço em bancos e entregas","Update address at banks and deliveries","Actualizar dirección en bancos y entregas"),
+L("Reservar elevador ou vaga para o caminhão","Book the elevator or truck spot","Reservar ascensor o lugar para el camión"),
+L("Kit da primeira noite: roupa, higiene e lanche","First-night kit: clothes, hygiene and snacks","Kit de la primera noche: ropa, higiene y snack"),
+L("Conferir cômodos, armários e tomadas ao sair","Check rooms, cabinets and outlets when leaving","Revisar ambientes, placares y enchufes al salir"),
+L("Ler o medidor de luz e água da casa antiga","Read power and water meters at the old home","Leer el medidor de luz y agua de la casa antigua")]] ]};
+var state=S.groups.map(function(g){return g[1].map(function(){return false;});});
+var custom=[];
+root.innerHTML='<div class="panel"><div class="stats"><div class="stat"><b id="progCount">0/0</b><span>'+esc(t(S.progress))+'</span></div></div>'+
+'<div class="progress"><div id="progBar" style="width:0%"></div></div><div id="groups"></div>'+
+'<div class="opts" style="margin-top:14px">'+fieldHTML("fCustom",t(S.addPlaceholder),'type="text" autocomplete="off" placeholder="'+esc(t(S.addPlaceholder))+'"')+
+'<div class="field" style="flex:0 0 auto"><label>&nbsp;</label><button type="button" class="btn" id="addCustom">'+esc(t(S.add))+"</button></div></div>"+
+'<div class="btn-row"><button class="btn primary" id="copyListBtn">'+esc(t(S.copyList))+'</button><button class="btn" id="resetBtn">'+esc(t(S.reset))+"</button></div>"+
+'<p class="source-note">'+esc(t(S.note))+"</p></div>";
+function render(){
+var html="";
+S.groups.forEach(function(g,gi){
+html+='<div class="check-group"><h3>'+esc(t(g[0]))+"</h3>";
+g[1].forEach(function(item,ii){
+html+='<label class="check-item'+(state[gi][ii]?" done":"")+'"><input type="checkbox" data-g="'+gi+'" data-i="'+ii+'"'+(state[gi][ii]?" checked":"")+'><span>'+esc(t(item))+"</span></label>";});
+html+="</div>";});
+if(custom.length){
+html+='<div class="check-group"><h3>'+esc(t(S.mine))+"</h3>";
+custom.forEach(function(item,ii){
+html+='<label class="check-item'+(item.done?" done":"")+'"><input type="checkbox" data-custom="'+ii+'"'+(item.done?" checked":"")+'><span>'+esc(item.text)+"</span></label>";});
+html+="</div>";}
+$("#groups",root).innerHTML=html;
+$$("#groups input[type=checkbox]",root).forEach(function(cb){
+cb.addEventListener("change",function(){
+if(cb.dataset.custom!=null)custom[parseInt(cb.dataset.custom,10)].done=cb.checked;
+else state[parseInt(cb.dataset.g,10)][parseInt(cb.dataset.i,10)]=cb.checked;
+render();});});
+var total=0,done=0;
+state.forEach(function(g){g.forEach(function(v){total++;if(v)done++;});});
+custom.forEach(function(i){total++;if(i.done)done++;});
+$("#progCount",root).textContent=done+"/"+total;
+$("#progBar",root).style.width=(total?done/total*100:0)+"%";}
+function listText(){
+var lines=[];
+S.groups.forEach(function(g,gi){
+lines.push(t(g[0]).toUpperCase());
+g[1].forEach(function(item,ii){lines.push((state[gi][ii]?"[x] ":"[ ] ")+t(item));});
+lines.push("");});
+if(custom.length){lines.push(t(S.mine).toUpperCase());
+custom.forEach(function(i){lines.push((i.done?"[x] ":"[ ] ")+i.text);});}
+return lines.join("\n").trim();}
+$("#addCustom",root).addEventListener("click",function(){
+var v=$("#fCustom",root).value.trim();if(!v)return;
+custom.push({text:v,done:false});$("#fCustom",root).value="";render();});
+$("#fCustom",root).addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();$("#addCustom",root).click();}});
+$("#resetBtn",root).addEventListener("click",function(){
+state=state.map(function(g){return g.map(function(){return false;});});
+custom.forEach(function(i){i.done=false;});render();});
+$("#copyListBtn",root).addEventListener("click",function(){
+var txt=listText();
+function done(){toast(t(UI.copied));}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){});}
+else{var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();
+try{document.execCommand("copy");done();}catch(e){}document.body.removeChild(ta);}});
+render();}},
+
+{id:"reboco",cat:"finish",icon:"plaster",
+name:L("Reboco e contrapiso","Plaster & Subfloor","Revoque y contrapiso"),
+desc:L("Cimento, areia e cal por área, espessura e traço da massa.","Cement, sand and lime by area, thickness and mortar mix.","Cemento, arena y cal por área, espesor y dosificación de la mezcla."),
+render:function(root){
+var S={kind:L("Tipo de massa","Mortar type","Tipo de mezcla"),
+plaster:L("Reboco / massa única","Plaster / single coat","Revoque / capa única"),
+subfloor:L("Contrapiso","Subfloor (screed)","Contrapiso"),
+mode:L("Como informar a área?","How to enter the area?","¿Cómo informar el área?"),
+dims:L("Medidas","Measurements","Medidas"),direct:L("Área direta","Direct area","Área directa"),
+thickness:L("Espessura (cm)","Thickness (cm)","Espesor (cm)"),
+mix:L("Traço","Mix ratio","Dosificación"),
+cement:L("Cimento (sacos de 50 kg)","Cement (50 kg bags)","Cemento (bolsas de 50 kg)"),
+lime:L("Cal (sacos de 20 kg)","Lime (20 kg bags)","Cal (bolsas de 20 kg)"),
+sand:L("Areia","Sand","Arena"),
+sandCans:L("Areia em latas de 18 L","Sand in 18 L cans","Arena en latas de 18 L"),
+volume:L("Volume de massa","Mortar volume","Volumen de mezcla"),
+plasterMixes:[["1,2,8","1 : 2 : 8 (cimento : cal : areia)"],
+["1,2,9","1 : 2 : 9 (cimento : cal : areia)"],
+["1,1,6","1 : 1 : 6 (cimento : cal : areia) — forte"]],
+subfloorMixes:[["1,3","1 : 3 (cimento : areia)"],
+["1,4","1 : 4 (cimento : areia)"],
+["1,5","1 : 5 (cimento : areia) — fraco"]],
+source:L("Método do volume seco com empolamento de 30%: volume seco = área × espessura × 1,30, repartido pelo traço. Densidades: cimento 1.440 kg/m³ e cal hidratada cerca de 600 kg/m³. Espessuras típicas: reboco de 1,5 a 2,5 cm e contrapiso de 3 a 5 cm. Parede fora de prumo consome bem mais massa que o calculado.",
+"Dry volume method with 30% bulking: dry volume = area × thickness × 1.30, split by the mix ratio. Densities: cement 1,440 kg/m³ and hydrated lime about 600 kg/m³. Typical thickness: plaster 1.5 to 2.5 cm and subfloor 3 to 5 cm. Out-of-plumb walls use much more mortar than calculated.",
+"Método del volumen seco con esponjamiento del 30%: volumen seco = área × espesor × 1,30, repartido por la dosificación. Densidades: cemento 1.440 kg/m³ y cal hidratada cerca de 600 kg/m³. Espesores típicos: revoque de 1,5 a 2,5 cm y contrapiso de 3 a 5 cm. Una pared fuera de plomo consume mucha más mezcla que lo calculado.")};
+var self=this;var summary=null;
+root.innerHTML='<div class="panel"><div class="opts">'+segHTML("fKind",t(S.kind),[["plaster",t(S.plaster)],["subfloor",t(S.subfloor)]])+
+segHTML("fMode",t(S.mode),[["dims",t(S.dims)],["direct",t(S.direct)]])+"</div>"+
+'<div class="opts" id="dimFields" style="margin-top:12px">'+numField("fLength",t(UI.length),"5")+numField("fWidth",t(UI.width),"2,70")+"</div>"+
+'<div class="opts" id="areaFields" style="margin-top:12px" hidden>'+numField("fArea",t(UI.area),"13,5")+"</div>"+
+'<div class="opts" style="margin-top:12px"><div class="field"><label for="fMix">'+esc(t(S.mix))+'</label><select id="fMix"></select></div>'+
+numField("fThickness",t(S.thickness),"2","2")+numField("fWaste",t(UI.waste),"10","10")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+function fillMixes(){
+var kind=segVal(root,"fKind");
+var mixes=kind==="plaster"?S.plasterMixes:S.subfloorMixes;
+$("#fMix",root).innerHTML=mixes.map(function(m){return '<option value="'+m[0]+'">'+esc(m[1])+"</option>";}).join("");}
+function calc(){
+var mode=segVal(root,"fMode");
+$("#dimFields",root).hidden=mode!=="dims";
+$("#areaFields",root).hidden=mode!=="direct";
+var area=mode==="dims"?val(root,"fLength")*val(root,"fWidth"):val(root,"fArea");
+var thickness=val(root,"fThickness"),waste=val(root,"fWaste")||0;
+var ratio=$("#fMix",root).value.split(",").map(parseFloat);
+var panel=$("#resultPanel",root);
+if(!(area>0&&thickness>0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=plasterCalc(area,thickness,ratio,waste);
+var stats=statHTML(fmt(area,1)+" m²",t(UI.area))+
+statHTML(fmt(r.volume,2)+" m³",t(S.volume))+
+statHTML(fmt(r.cementBags50),t(S.cement));
+if(r.limeBags20>0)stats+=statHTML(fmt(r.limeBags20),t(S.lime));
+stats+=statHTML(fmt(r.sandM3,2)+" m³",t(S.sand))+
+statHTML(fmt(Math.ceil(r.sandM3/0.018)),t(S.sandCans));
+panel.innerHTML='<div class="stats">'+stats+"</div>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+fmt(area,1)+" m² × "+fmt(thickness,1)+" cm · "+t(S.cement)+": "+fmt(r.cementBags50)+
+(r.limeBags20>0?" · "+t(S.lime)+": "+fmt(r.limeBags20):"")+" · "+t(S.sand)+": "+fmt(r.sandM3,2)+" m³";
+setCopyEnabled(root,true);}
+wireSeg(root,"fKind",function(){fillMixes();calc();});
+wireSeg(root,"fMode",calc);
+onInput(root,calc);
+fillMixes();
+wireCopy(root,function(){return summary;});
+calc();}},
+
+{id:"telhas",cat:"structure",icon:"roof",
+name:L("Telhas por área e inclinação","Roof Tiles by Area & Slope","Tejas por área e inclinación"),
+desc:L("Quantas telhas e cumeeiras, corrigindo a área pela inclinação do telhado.","How many tiles and ridge pieces, correcting area for roof slope.","Cuántas tejas y cumbreras, corrigiendo el área por la inclinación del techo."),
+render:function(root){
+var S={type:L("Tipo de telha","Tile type","Tipo de teja"),
+types:[["17",L("Portuguesa (17/m²)","Portuguese (17/m²)","Portuguesa (17/m²)")],
+["16",L("Romana (16/m²)","Roman (16/m²)","Romana (16/m²)")],
+["16",L("Francesa (16/m²)","French (16/m²)","Francesa (16/m²)")],
+["12",L("Americana (12/m²)","American (12/m²)","Americana (12/m²)")],
+["0.43",L("Fibrocimento ondulada 2,44×1,10 m","Corrugated fiber cement 2.44×1.10 m","Fibrocemento ondulada 2,44×1,10 m")],
+["custom",L("Rendimento personalizado","Custom yield","Rendimiento personalizado")]],
+mode:L("Como informar a área?","How to enter the area?","¿Cómo informar el área?"),
+dims:L("Medidas da planta","Footprint measurements","Medidas de la planta"),direct:L("Área direta","Direct area","Área directa"),
+planArea:L("Área da planta","Footprint area","Área de la planta"),
+slope:L("Inclinação (%)","Slope (%)","Inclinación (%)"),
+perM2:L("Telhas por m²","Tiles per m²","Tejas por m²"),
+ridgeLen:L("Comprimento da cumeeira (m, opcional)","Ridge length (m, optional)","Largo de la cumbrera (m, opcional)"),
+roofArea:L("Área real do telhado","Real roof area","Área real del techo"),
+tiles:L("Telhas para comprar","Tiles to buy","Tejas a comprar"),
+ridge:L("Cumeeiras (aprox. 3/m)","Ridge pieces (approx. 3/m)","Cumbreras (aprox. 3/m)"),
+source:L("Fórmula: área real = área da planta × √(1 + (inclinação/100)²). Com 30% de inclinação, o telhado é cerca de 4,4% maior que a planta; com 45%, cerca de 9,7% maior. Rendimentos médios de mercado; confirme com o fabricante, pois variam por modelo e pelo recobrimento. Não esqueça beirais, rufos, calhas e a margem de quebra.",
+"Formula: real area = footprint area × √(1 + (slope/100)²). At 30% slope, the roof is about 4.4% larger than the footprint; at 45%, about 9.7% larger. Average market yields; confirm with the manufacturer, as they vary by model and overlap. Do not forget eaves, flashing, gutters and the breakage margin.",
+"Fórmula: área real = área de la planta × √(1 + (inclinación/100)²). Con 30% de inclinación, el techo es cerca de 4,4% mayor que la planta; con 45%, cerca de 9,7% mayor. Rendimientos medios de mercado; confirma con el fabricante, pues varían por modelo y recubrimiento. No olvides aleros, babetas, canaletas y el margen de rotura.")};
+var self=this;var summary=null;
+var typeOpts=S.types.map(function(x,i){return [String(i),t(x[1])];});
+root.innerHTML='<div class="panel"><div class="opts">'+selectHTML("fType",t(S.type),typeOpts,"0")+
+segHTML("fMode",t(S.mode),[["dims",t(S.dims)],["direct",t(S.direct)]])+"</div>"+
+'<div class="opts" id="dimFields" style="margin-top:12px">'+numField("fLength",t(UI.length),"10")+numField("fWidth",t(UI.width),"8")+"</div>"+
+'<div class="opts" id="areaFields" style="margin-top:12px" hidden>'+numField("fArea",t(S.planArea),"80")+"</div>"+
+'<div class="opts" style="margin-top:12px">'+numField("fSlope",t(S.slope),"30","30")+
+numField("fPerM2",t(S.perM2),"17","17")+numField("fRidge",t(S.ridgeLen),"10")+
+numField("fWaste",t(UI.waste),"5","5")+"</div></div>"+
+'<div class="panel" id="resultPanel"><p class="empty-note">'+esc(t(UI.fill))+"</p></div>"+copyBtnHTML();
+function calc(){
+var mode=segVal(root,"fMode");
+$("#dimFields",root).hidden=mode!=="dims";
+$("#areaFields",root).hidden=mode!=="direct";
+var planArea=mode==="dims"?val(root,"fLength")*val(root,"fWidth"):val(root,"fArea");
+var slope=val(root,"fSlope"),perM2=val(root,"fPerM2"),
+ridge=val(root,"fRidge")||0,waste=val(root,"fWaste")||0;
+var panel=$("#resultPanel",root);
+if(!(planArea>0&&slope>=0&&perM2>0)){panel.innerHTML='<p class="empty-note">'+esc(t(UI.fill))+"</p>";summary=null;setCopyEnabled(root,false);return;}
+var r=roofCalc(planArea,slope,perM2,waste,ridge,3);
+var stats=statHTML(fmt(r.planArea,1)+" m²",t(S.planArea))+
+statHTML(fmt(r.roofArea,1)+" m²",t(S.roofArea))+
+statHTML(fmt(r.tiles),t(S.tiles));
+if(r.ridgePieces>0)stats+=statHTML(fmt(r.ridgePieces),t(S.ridge));
+panel.innerHTML='<div class="stats">'+stats+"</div>"+
+'<p class="source-note">'+esc(t(S.source))+"</p>";
+summary=t(self.name)+" — "+t(S.roofArea)+": "+fmt(r.roofArea,1)+" m² · "+t(S.tiles)+": "+fmt(r.tiles)+
+(r.ridgePieces>0?" · "+t(S.ridge)+": "+fmt(r.ridgePieces):"");
+setCopyEnabled(root,true);}
+$("#fType",root).addEventListener("change",function(){
+var idx=parseInt($("#fType",root).value,10);
+var v=S.types[idx][0];
+if(v!=="custom")$("#fPerM2",root).value=String(v).replace(".",",");
+calc();});
+wireSeg(root,"fMode",calc);
+onInput(root,calc);
+wireCopy(root,function(){return summary;});
+calc();}}
+);
+
+var currentCat="all",currentTool=null;
+function renderChips(){var cats=["all"].concat(Object.keys(CATS));
+$("#chips").innerHTML=cats.map(function(c){
+var label=c==="all"?t(UI.all):t(CATS[c]);
+return '<button class="chip" data-cat="'+c+'" aria-pressed="'+(currentCat===c)+'">'+esc(label)+"</button>";}).join("");
+$$("#chips .chip").forEach(function(b){b.addEventListener("click",function(){currentCat=b.dataset.cat;renderChips();renderGrid();});});}
+function renderGrid(){var q=($("#searchInput").value||"").toLowerCase().trim();
+var list=TOOLS.filter(function(tool){
+if(currentCat!=="all"&&tool.cat!==currentCat)return false;
+if(!q)return true;
+var hay=(t(tool.name)+" "+t(tool.desc)+" "+tool.name.pt+" "+tool.name.en+" "+tool.name.es).toLowerCase();
+return hay.indexOf(q)>=0;});
+$("#toolGrid").innerHTML=list.map(function(tool){
+return '<button class="card" data-tool="'+tool.id+'"><span class="tile">'+ICONS[tool.icon]+"</span><h3>"+esc(t(tool.name))+"</h3><p>"+esc(t(tool.desc))+"</p></button>";}).join("");
+$$("#toolGrid .card").forEach(function(card){card.addEventListener("click",function(){openTool(card.dataset.tool);});});}
+function openTool(id){var tool=TOOLS.filter(function(x){return x.id===id;})[0];if(!tool)return;
+currentTool=tool;$("#homeView").hidden=true;$("#toolView").hidden=false;
+$("#toolTitle").textContent=t(tool.name);$("#toolSub").textContent=t(tool.desc);
+$("#backBtn").textContent=t(UI.back);
+var body=$("#toolBody");body.innerHTML="";tool.render(body);
+window.scrollTo(0,0);}
+function goHome(){currentTool=null;$("#toolView").hidden=true;$("#homeView").hidden=false;window.scrollTo(0,0);}
+function renderStatic(){
+document.documentElement.lang=LANG==="pt"?"pt-BR":LANG;
+$("#badgeText").textContent=t(UI.family);
+$("#heroTitle").innerHTML=t(UI.heroTitle);
+$("#heroSub").textContent=t(UI.heroSub);
+$("#searchInput").placeholder=t(UI.search);
+$("#searchInput").setAttribute("aria-label",t(UI.search));
+$("#disclaimerBox").innerHTML=t(UI.disclaimer);
+$("#seoH2a").textContent=t(UI.seoH2a);$("#seoPa").textContent=t(UI.seoPa);
+$("#seoPb").textContent=t(UI.seoPb);$("#seoH2b").textContent=t(UI.seoH2b);
+$("#faqList").innerHTML=FAQ.map(function(f){
+return "<details><summary>"+esc(t(f[0]))+"</summary><p>"+esc(t(f[1]))+"</p></details>";}).join("");
+$("#footerFam").textContent=t(UI.family);
+$("#footerDisc").textContent=t(UI.footerDisc);
+$("#footerText").textContent=t(UI.footer);
+$("#familyNav").innerHTML=FAMILY.map(function(f){
+var cur=f[0]==="BambuCasa";
+return '<a href="'+f[1]+'"'+(cur?' class="current" aria-current="page"':"")+">"+esc(f[0])+"</a>";}).join("");
+$$(".lang-switch button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===LANG?"true":"false");});
+renderChips();renderGrid();
+if(currentTool)openTool(currentTool.id);}
+$$(".lang-switch button").forEach(function(b){b.addEventListener("click",function(){
+LANG=b.dataset.lang;try{localStorage.setItem("bambucasa-lang",LANG);}catch(e){}renderStatic();});});
+$("#searchInput").addEventListener("input",renderGrid);
+$("#backBtn").addEventListener("click",goHome);
+$("#brandBtn").addEventListener("click",goHome);
+renderStatic();
+/* Collapse the ad slot if AdSense does not fill it */
+(function(){var checks=0;var iv=setInterval(function(){checks++;
+var ins=$("#adSlot ins");if(!ins){clearInterval(iv);return;}
+if(ins.getAttribute("data-ad-status")==="unfilled"){ $("#adSlot").style.display="none";clearInterval(iv);return;}
+if(ins.offsetHeight>10){clearInterval(iv);return;}
+if(checks>=6){if(ins.offsetHeight<10)$("#adSlot").style.display="none";clearInterval(iv);}},1500);})();
+</script>
+</body>
+</html>
